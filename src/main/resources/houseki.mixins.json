@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "anya.pizza.houseki.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "HuskSpearMixin",
+    "MobSpearDropMixin",
+    "ZombieHorseSpearMixin",
+    "ZombieSpearMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
