@@ -25,10 +25,8 @@ public class ModLootTableModifiers {
     private static final Identifier ANCIENT_CITY_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/ancient_city");
     private static final Identifier BASTION_TREASURE_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/bastion_treasure");
     private static final Identifier BURIED_TREASURE_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/buried_treasure");
-    private static final Identifier CAMEL_HUSK_ID = Identifier.fromNamespaceAndPath("minecraft", "entities/camel_husk");
     private static final Identifier DESERT_PYRAMID_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/desert/pyramid");
     private static final Identifier END_CITY_TREASURE_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/end_city_treasure");
-    private static final Identifier HUSK_ID = Identifier.fromNamespaceAndPath("minecraft", "entities/husk");
     private static final Identifier JUNGLE_TEMPLE_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/jungle_temple");
     private static final Identifier OCEAN_RUINS_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/underwater_run_big");
     private static final Identifier PILLAGER_OUTPOST_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/pillager_outpost");
@@ -45,8 +43,6 @@ public class ModLootTableModifiers {
     private static final Identifier VILLAGE_WEAPONSMITH_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/village/village_weaponsmith");
     private static final Identifier WOODLAND_MANSION_ID = Identifier.fromNamespaceAndPath("minecraft", "chests/woodland_mansion");
     private static final Identifier WARDEN_ID = Identifier.fromNamespaceAndPath("minecraft", "entities/warden");
-    private static final Identifier ZOMBIE_ID = Identifier.fromNamespaceAndPath("minecraft", "entities/zombie");
-    private static final Identifier ZOMBIE_HORSE_ID = Identifier.fromNamespaceAndPath("minecraft", "entities/zombie_horse");
 
     public static void addPools(Identifier id, Consumer<LootPool> addPool, HolderGetter.Provider registry) {
         if (ABANDONED_MINESHAFT_ID.equals(id)) {
@@ -219,15 +215,6 @@ public class ModLootTableModifiers {
             addPool.accept(poolBuilder.build());
         }
 
-        if (CAMEL_HUSK_ID.equals(id)) {
-            LootPool.Builder poolBuilder = LootPool.lootPool()
-                    .setRolls(ContextIntProviders.exactly(1))
-                    .when(LootItemRandomChanceCondition.randomChance(0.5f))
-                    .add(LootItem.lootTableItem(ModItems.RAINBOW_PYRITE_SPEAR))
-                    .add(LootItem.lootTableItem(ModItems.ALUMINUM_SPEAR)).apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(1)));
-            addPool.accept(poolBuilder.build());
-        }
-
         if (DESERT_PYRAMID_ID.equals(id)) {
             LootPool.Builder poolBuilder = LootPool.lootPool()
                     .setRolls(ContextIntProviders.between(2, 4))
@@ -295,15 +282,6 @@ public class ModLootTableModifiers {
                     .add(LootItem.lootTableItem(ModItems.DIAMOND_DRILL_BIT).setWeight(1))
                     .add(LootItem.lootTableItem(ModItems.RAINBOW_PYRITE_SPEAR).setWeight(1).apply(new EnchantWithLevelsFunction.Builder(ContextIntProviders.between(20, 39))))
                     .add(LootItem.lootTableItem(ModItems.ALUMINUM_SPEAR).setWeight(1).apply(new EnchantWithLevelsFunction.Builder(ContextIntProviders.between(20, 39))));
-            addPool.accept(poolBuilder.build());
-        }
-
-        if (HUSK_ID.equals(id)) {
-            LootPool.Builder poolBuilder = LootPool.lootPool()
-                    .setRolls(ContextIntProviders.exactly(1))
-                    .when(LootItemRandomChanceCondition.randomChance(0.5f))
-                    .add(LootItem.lootTableItem(ModItems.RAINBOW_PYRITE_SPEAR))
-                    .add(LootItem.lootTableItem(ModItems.ALUMINUM_SPEAR)).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2)));
             addPool.accept(poolBuilder.build());
         }
 
@@ -567,24 +545,6 @@ public class ModLootTableModifiers {
                     .add(LootItem.lootTableItem(ModBlocks.METEORIC_IRON))
                     .add(LootItem.lootTableItem(ModItems.PINKU_SHARD))
                     .add(LootItem.lootTableItem(ModItems.PINKU).when(LootItemRandomChanceCondition.randomChance(0.1f))).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2)));
-            addPool.accept(poolBuilder.build());
-        }
-
-        if (ZOMBIE_ID.equals(id)) {
-            LootPool.Builder poolBuilder = LootPool.lootPool()
-                    .setRolls(ContextIntProviders.exactly(1))
-                    .when(LootItemRandomChanceCondition.randomChance(0.5f))
-                    .add(LootItem.lootTableItem(ModItems.RAINBOW_PYRITE_SPEAR))
-                    .add(LootItem.lootTableItem(ModItems.ALUMINUM_SPEAR)).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2)));
-            addPool.accept(poolBuilder.build());
-        }
-
-        if (ZOMBIE_HORSE_ID.equals(id)) {
-            LootPool.Builder poolBuilder = LootPool.lootPool()
-                    .setRolls(ContextIntProviders.exactly(1))
-                    .when(LootItemRandomChanceCondition.randomChance(0.5f))
-                    .add(LootItem.lootTableItem(ModItems.RAINBOW_PYRITE_SPEAR))
-                    .add(LootItem.lootTableItem(ModItems.ALUMINUM_SPEAR)).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2)));
             addPool.accept(poolBuilder.build());
         }
     }
