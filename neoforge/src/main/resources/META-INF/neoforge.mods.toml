@@ -13,6 +13,9 @@ displayURL = "https://github.com/AnyaPizza/Houseki"
 iconFile = "assets/houseki/icon.png"
 description = "Adds new ores and items inspired by their real-life counterparts."
 
+[[mixins]]
+config = "houseki.mixins.json"
+
 [[dependencies.houseki]]
 modId = "minecraft"
 type = "required"

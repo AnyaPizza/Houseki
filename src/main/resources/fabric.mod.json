@@ -32,6 +32,7 @@
 		]
 	},
 	"mixins": [
+		"houseki.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.2",
