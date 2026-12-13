@@ -5,7 +5,7 @@ import anya.pizza.houseki.block.entity.custom.FoundryBlockEntity;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
@@ -37,11 +37,11 @@ public class FoundryScreen extends AbstractContainerScreen<FoundryScreenHandler>
         int x = (width - imageWidth) / 2;
         int y = (height - imageHeight) / 2;
 
-        graphics.blit(RenderPipelines.GUI_TEXTURED, GUI_TEXTURE, x, y, 0, 0, 176, 176, 256, 256);
+        graphics.blit(GuiPipeline.TEXTURED, GUI_TEXTURE, x, y, 0, 0, 176, 176, 256, 256);
 
         if (menu.isBurning()) {
             int fireHeight = menu.getScaledFuelProgress();
-            graphics.blit(RenderPipelines.GUI_TEXTURED, MELTING_TEXTURE, x + 27, y + 36 + (14 - fireHeight), 0, 14 - fireHeight, 14, fireHeight, 14, 14);
+            graphics.blit(GuiPipeline.TEXTURED, MELTING_TEXTURE, x + 27, y + 36 + (14 - fireHeight), 0, 14 - fireHeight, 14, fireHeight, 14, 14);
         }
 
         if (menu.getSteelLevel() > 0 || menu.getMeteoricIronLevel() > 0) {
@@ -52,7 +52,7 @@ public class FoundryScreen extends AbstractContainerScreen<FoundryScreenHandler>
 
             if (displayLevel > 0) {
                 int scaledFluidHeight = (int) ((float) displayLevel / maxLevel * 43);
-                graphics.blit(RenderPipelines.GUI_TEXTURED, FLUID_TEXTURE, x + 80, y + 22 + (43 - scaledFluidHeight), 0, 43 - scaledFluidHeight, 16, scaledFluidHeight, 16, 43);
+                graphics.blit(GuiPipeline.TEXTURED, FLUID_TEXTURE, x + 80, y + 22 + (43 - scaledFluidHeight), 0, 43 - scaledFluidHeight, 16, scaledFluidHeight, 16, 43);
 
                 // Blue tint overlay for meteoric iron to visually distinguish it
                 if (activeType == FoundryBlockEntity.METAL_METEORIC_IRON) {
@@ -63,12 +63,12 @@ public class FoundryScreen extends AbstractContainerScreen<FoundryScreenHandler>
 
         if (menu.getMeltProgress() > 0) {
             int meltPixelWidth = (int) ((float) menu.getMeltProgress() / menu.getMaxMeltProgress() * 24);
-            graphics.blit(RenderPipelines.GUI_TEXTURED, ARROW_TEXTURE, x + 49, y + 35, 0, 0, meltPixelWidth, 16, 24, 16);
+            graphics.blit(GuiPipeline.TEXTURED, ARROW_TEXTURE, x + 49, y + 35, 0, 0, meltPixelWidth, 16, 24, 16);
         }
 
         if (menu.getCastProgress() > 0) {
             int castPixelWidth = (int) ((float) menu.getCastProgress() / menu.getMaxCastTime() * 24);
-            graphics.blit(RenderPipelines.GUI_TEXTURED, ARROW_TEXTURE2, x + 102, y + 35, 0, 0, castPixelWidth, 16, 24, 16);
+            graphics.blit(GuiPipeline.TEXTURED, ARROW_TEXTURE2, x + 102, y + 35, 0, 0, castPixelWidth, 16, 24, 16);
         }
 
         ItemStack coolingStack = menu.getSlot(4).getItem();
@@ -94,10 +94,10 @@ public class FoundryScreen extends AbstractContainerScreen<FoundryScreenHandler>
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        extractMenuBackground(graphics);
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
-        extractTooltip(graphics, mouseX, mouseY);
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
+        int mouseX = graphics.mouseX();
+        int mouseY = graphics.mouseY();
 
         //Tooltips for fluid tank
         if (isHovering(80, 21, 16, 45, mouseX, mouseY)) {

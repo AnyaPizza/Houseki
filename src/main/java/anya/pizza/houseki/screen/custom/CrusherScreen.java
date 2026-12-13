@@ -1,7 +1,7 @@
 package anya.pizza.houseki.screen.custom;
 
 import anya.pizza.houseki.Houseki;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.world.entity.player.Inventory;
@@ -30,14 +30,14 @@ public class CrusherScreen extends AbstractContainerScreen<CrusherScreenHandler>
         int x = (width - imageWidth) / 2;
         int y = (height - 196) / 2;
 
-        graphics.blit(RenderPipelines.GUI_TEXTURED, GUI_TEXTURE, x, y, 0, 0, 176, 176, 256, 256);
+        graphics.blit(GuiPipeline.TEXTURED, GUI_TEXTURE, x, y, 0, 0, 176, 176, 256, 256);
         renderProgressArrow(graphics, x, y);
         renderProgressCrushing(graphics, x, y);
     }
 
     private void renderProgressArrow(GuiGraphicsExtractor context, int x, int y) {
         if(menu.getPropertyDelegate().get(0) > 0 && menu.isCrafting()) {
-            context.blit(RenderPipelines.GUI_TEXTURED, ARROW_TEXTURE, x + 79, y + 39, 0, 0,
+            context.blit(GuiPipeline.TEXTURED, ARROW_TEXTURE, x + 79, y + 39, 0, 0,
                     menu.getScaledArrowProgress(), 16, 24, 16);
         }
     }
@@ -45,15 +45,8 @@ public class CrusherScreen extends AbstractContainerScreen<CrusherScreenHandler>
     private void renderProgressCrushing(GuiGraphicsExtractor context, int x, int y) {
         if (menu.isBurning()) {
             int progress = menu.getScaledFuelProgress();
-            context.blit(RenderPipelines.GUI_TEXTURED, CRUSHING_TEXTURE, x + 5, y + 69 - progress, 0,
+            context.blit(GuiPipeline.TEXTURED, CRUSHING_TEXTURE, x + 5, y + 69 - progress, 0,
                     20 - progress, 6, progress, 6, 20);
         }
-    }
-
-    @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        extractMenuBackground(graphics);
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
-        extractTooltip(graphics, mouseX, mouseY);
     }
 }

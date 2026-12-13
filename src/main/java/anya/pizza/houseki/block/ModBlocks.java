@@ -26,7 +26,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.valueproviders.UniformInt;
@@ -44,19 +44,19 @@ public class ModBlocks {
     private static final Map<Identifier, Block> BLOCK_ITEMS = new LinkedHashMap<>();
     //Adds Block
     public static final Block BLOCK_OF_PINKU = registerBlock("block_of_pinku",
-            properties -> new Block(properties.mapColor(MapColor.COLOR_PINK).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5, 1000).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.COLOR_PINK).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5, 1000).sound(BlockSoundSets.METAL)));
 
     public static final Block BLOCK_OF_RAINBOW_PYRITE = registerBlock("block_of_rainbow_pyrite",
-            properties -> new Block(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5, 6).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5, 6).sound(BlockSoundSets.METAL)));
 
     public static final Block BLOCK_OF_TUNGSTEN_B = registerBlock("block_of_tungsten_b",
-            properties -> new Block(properties.mapColor(MapColor.CLAY).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(10, 1000).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.CLAY).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(10, 1000).sound(BlockSoundSets.METAL)));
 
     public static final Block BLOCK_OF_ALUMINUM = registerBlock("block_of_aluminum",
-            properties -> new Block(properties.mapColor(MapColor.SNOW).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(8, 500).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.SNOW).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(8, 500).sound(BlockSoundSets.METAL)));
 
     public static final Block ALUMINUM_GLASS = registerBlock("aluminum_glass",
-            properties -> new TransparentBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(SoundType.GLASS)
+            properties -> new TransparentBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(BlockSoundSets.GLASS)
                     .noOcclusion().isValidSpawn((_, _, _, _) -> false).isRedstoneConductor((_, _, _) -> false).isSuffocating((_, _, _) -> false)) {
                 @Override
                 public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
@@ -65,7 +65,7 @@ public class ModBlocks {
             });
 
     public static final Block ALUMINUM_GLASS_PANE = registerBlock("aluminum_glass_pane",
-            properties -> new IronBarsBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(SoundType.GLASS).noOcclusion()) {
+            properties -> new IronBarsBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(BlockSoundSets.GLASS).noOcclusion()) {
                 @Override
                 public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
                     return super.getVisualShape(state, world, pos, context);
@@ -73,13 +73,13 @@ public class ModBlocks {
             });
 
     public static final Block BLOCK_OF_SAPPHIRE = registerBlock("block_of_sapphire",
-            properties -> new Block(properties.mapColor(MapColor.COLOR_BLUE).requiresCorrectToolForDrops().strength(9, 500).sound(SoundType.NETHERITE_BLOCK)));
+            properties -> new Block(properties.mapColor(MapColor.COLOR_BLUE).requiresCorrectToolForDrops().strength(9, 500).sound(BlockSoundSets.NETHERITE_BLOCK)));
 
     public static final Block BLOCK_OF_JADEITE = registerBlock("block_of_jadeite",
-            properties -> new Block(properties.mapColor(MapColor.GRASS).requiresCorrectToolForDrops().strength(5, 6).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.GRASS).requiresCorrectToolForDrops().strength(5, 6).sound(BlockSoundSets.METAL)));
 
     public static final Block BLOCK_OF_PLATINUM = registerBlock("block_of_platinum",
-            properties -> new Block(properties.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).requiresCorrectToolForDrops().strength(5, 6).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).requiresCorrectToolForDrops().strength(5, 6).sound(BlockSoundSets.METAL)));
 
     public static final Block LIMESTONE = registerBlock("limestone",
             properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
@@ -106,10 +106,10 @@ public class ModBlocks {
             properties -> new Block(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block BLOCK_OF_STEEL = registerBlock("block_of_steel",
-            properties -> new Block(properties.mapColor(MapColor.CLAY).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(4.5F, 5.5F).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.CLAY).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(4.5F, 5.5F).sound(BlockSoundSets.METAL)));
 
     public static final Block BLOCK_OF_CAST_STEEL = registerBlock("block_of_cast_steel",
-            properties -> new Block(properties.mapColor(MapColor.CLAY).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5.5F, 6.5F).sound(SoundType.METAL)));
+            properties -> new Block(properties.mapColor(MapColor.CLAY).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(5.5F, 6.5F).sound(BlockSoundSets.METAL)));
 
     public static final Block BAUXITE = registerBlock("bauxite",
             properties -> new Block(properties.mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.25F, 4.2F)));
@@ -129,7 +129,7 @@ public class ModBlocks {
     //Adds Ore
     public static final Block PINKU_ORE = registerBlock("pinku_ore",
             properties -> new Block(properties
-                    .mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK).strength(15, 9).lightLevel(s -> 1)));
+                    .mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().sound(BlockSoundSets.NETHERITE_BLOCK).strength(15, 9).lightLevel(s -> 1)));
                         //10 Moh Scale
     public static final Block RAINBOW_PYRITE_ORE = registerBlock("rainbow_pyrite_ore",
             properties -> new DropExperienceBlock(UniformInt.of(3, 7), properties
@@ -153,11 +153,11 @@ public class ModBlocks {
 
     public static final Block SCHEELITE_ORE = registerBlock("scheelite_ore",
             properties -> new DropExperienceBlock(UniformInt.of(2, 5), properties
-                    .mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3, 4).sound(SoundType.NETHERRACK)));
+                    .mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3, 4).sound(BlockSoundSets.NETHERRACK)));
                         //4.5 Moh Scale
     public static final Block DEEPSLATE_SAPPHIRE_ORE = registerBlock("deepslate_sapphire_ore",
             properties -> new DropExperienceBlock(UniformInt.of(5, 8), properties
-                    .mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(10, 8).sound(SoundType.DEEPSLATE)));
+                    .mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(10, 8).sound(BlockSoundSets.DEEPSLATE)));
 
     public static final Block SAPPHIRE_ORE = registerBlock("sapphire_ore",
             properties -> new DropExperienceBlock(UniformInt.of(5, 8), properties
@@ -182,7 +182,7 @@ public class ModBlocks {
 
     public static final Block DEEPSLATE_PLATINUM_ORE = registerBlock("deepslate_platinum_ore",
             properties -> new DropExperienceBlock(UniformInt.of(2, 5), properties
-                    .mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3, 4).sound(SoundType.DEEPSLATE)));
+                    .mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3, 4).sound(BlockSoundSets.DEEPSLATE)));
 
     public static final Block SUGILITE_ORE = registerBlock("sugilite_ore",
             properties -> new DropExperienceBlock(UniformInt.of(2, 5), properties

@@ -41,16 +41,15 @@
 		"houseki.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": ">=26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	},
 	"suggests": {
 		"atlas": ">=0.3.1",
-		"roughlyenoughitems": ">=26.3.824",
-		"jei": ">=31.17.0",
-		"modmenu": ">=21.0.0"
+		"jei": ">=32.3.0",
+		"modmenu": ">=22.0.0-rc.1"
 	},
 	"custom": {
 		"modmenu": {
