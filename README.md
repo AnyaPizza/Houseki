@@ -20,9 +20,9 @@ To learn more about the mod, you can visit the [Wiki](https://github.com/AnyaPiz
 
 ## Installation and development
 
-Choose the Houseki jar for your loader and Minecraft 26.3. Fabric requires [Fabric API](https://modrinth.com/mod/fabric-api). The NeoForge jar requires NeoForge 26.3.0.116 or newer for this Minecraft version.
+Choose the Houseki jar for your loader and Minecraft 26.4. The Fabric build uses Fabric Loader 0.20.1 and Fabric API 0.169.3+26.4. The NeoForge build uses NeoForge 26.4.0.24-beta.
 
-Install [Atlas](https://github.com/shaedy180/Atlas) 0.3.1 or newer for the same Minecraft version and loader to browse Crusher, Foundry Melting, and Foundry Casting recipes. Atlas runs on the client. Houseki syncs machine recipes from the server when you join and after datapack reloads.
+JEI 32.3.0.7 can show Crusher, Foundry Melting, and Foundry Casting recipes on both loaders. Houseki sends machine recipes when clients join and after datapack reloads. Atlas and REI integrations remain in the mod for compatible builds of those viewers. Neither viewer has a published Minecraft 26.4 build yet.
 
 With Java 25, run `./gradlew build`. Both jars are in `build/libs/`. For local testing, use `./gradlew :runClient` or `./gradlew :neoforge:runClient`.
 
@@ -97,7 +97,7 @@ The Foundry melts certain metals and then pours them into casts to produce tools
 
 In 1.21.11, REI is fully compatible with these crafters.
 
-On the 26.3 branch, optional JEI and REI integrations are fully compatible.
+On 26.4, use JEI to browse machine recipes.
 
 ---
 

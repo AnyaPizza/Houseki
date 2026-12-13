@@ -18,9 +18,11 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.core.particles.ItemParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.MenuProvider;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
@@ -101,7 +103,9 @@ public class CrusherBlock extends BaseEntityBlock {
         double yPos = pos.getY();
         double zPos = (double)pos.getZ() + 0.5;
         if (random.nextDouble() < 0.15) {
-            world.playLocalSound(xPos, yPos, zPos, SoundEvents.DRIPSTONE_BLOCK_BREAK, SoundSource.BLOCKS, 1.0f, 5.0f, false);
+            world.registryAccess().lookupOrThrow(Registries.BLOCK_SOUND_SET)
+                    .getValueOrThrow(BlockSoundSets.DRIPSTONE_BLOCK).breakSound()
+                    .ifPresent(sound -> world.playLocalSound(xPos, yPos, zPos, sound.value(), SoundSource.BLOCKS, 1.0f, 5.0f, false));
         }
         if (random.nextDouble() < 0.05) {
             world.playLocalSound(xPos, yPos, zPos, SoundEvents.GRINDSTONE_USE, SoundSource.BLOCKS, 0.7f, 0.5f, false);

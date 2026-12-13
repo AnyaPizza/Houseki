@@ -40,7 +40,7 @@ public class MeteoriteStructure extends Structure {
         int z = context.chunkPos().getMiddleBlockZ();
 
         // Find the surface height at this position using the worldgen heightmap
-        int surfaceY = context.chunkGenerator().getBaseHeight(
+        int surfaceY = context.chunkGenerator().getFirstFreeHeight(
                 x, z, Heightmap.Types.WORLD_SURFACE_WG, context.heightAccessor(), context.randomState());
 
         // Don't generate if the surface is too close to the world bottom (void, deep cave, etc.)
@@ -62,7 +62,7 @@ public class MeteoriteStructure extends Structure {
         // Determine biome variant now, while the full biome source is accessible.
         // During postProcess only nearby chunks are available, so sampling the biome
         // at the meteor center from there would crash for large structures.
-        Holder<Biome> biome = context.biomeResolver().getNoiseBiome(
+        Holder<Biome> biome = context.noiseBiomeResolver().getNoiseBiome(
                 x >> 2, surfaceY >> 2, z >> 2);
 
         // Reject ocean, river, beach and shore biomes outright. Without this,
@@ -97,10 +97,10 @@ public class MeteoriteStructure extends Structure {
         for (int[] off : offsets) {
             int sx = x + off[0];
             int sz = z + off[1];
-            int sampleSurface = context.chunkGenerator().getBaseHeight(
+            int sampleSurface = context.chunkGenerator().getFirstFreeHeight(
                     sx, sz, Heightmap.Types.WORLD_SURFACE_WG,
                     context.heightAccessor(), context.randomState());
-            int sampleFloor = context.chunkGenerator().getBaseHeight(
+            int sampleFloor = context.chunkGenerator().getFirstFreeHeight(
                     sx, sz, Heightmap.Types.OCEAN_FLOOR_WG,
                     context.heightAccessor(), context.randomState());
             // Water detected: surface is above the ocean floor
@@ -120,14 +120,15 @@ public class MeteoriteStructure extends Structure {
         for (int[] off : fluidChecks) {
             int sx = x + off[0];
             int sz = z + off[1];
-            int sampleSurface = context.chunkGenerator().getBaseHeight(
+            int sampleSurface = context.chunkGenerator().getFirstFreeHeight(
                     sx, sz, Heightmap.Types.WORLD_SURFACE_WG,
                     context.heightAccessor(), context.randomState());
             BlockState surfaceState = context.chunkGenerator().getBaseColumn(
                     sx, sz, context.heightAccessor(), context.randomState())
                     .getBlock(sampleSurface - 1);
-            if (surfaceState.getFluidState().is(FluidTags.WATER)
-                    || surfaceState.getFluidState().is(FluidTags.LAVA)) {
+            // Noise columns represent solid terrain with null.
+            if (surfaceState != null && (surfaceState.getFluidState().is(FluidTags.WATER)
+                    || surfaceState.getFluidState().is(FluidTags.LAVA))) {
                 return Optional.empty();
             }
         }
