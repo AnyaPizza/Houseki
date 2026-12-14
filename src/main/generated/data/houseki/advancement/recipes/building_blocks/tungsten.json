@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_block_of_tungsten": {
+    "has_block_of_tungsten_b": {
       "conditions": {
         "items": [
           {
-            "items": "houseki:block_of_tungsten"
+            "items": "houseki:block_of_tungsten_b"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_block_of_tungsten"
+      "has_block_of_tungsten_b"
     ]
   ],
   "rewards": {

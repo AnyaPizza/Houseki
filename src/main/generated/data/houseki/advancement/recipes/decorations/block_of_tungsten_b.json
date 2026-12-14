@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipes": "houseki:block_of_tungsten"
+        "recipes": "houseki:block_of_tungsten_b"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "houseki:block_of_tungsten"
+      "houseki:block_of_tungsten_b"
     ]
   }
 }

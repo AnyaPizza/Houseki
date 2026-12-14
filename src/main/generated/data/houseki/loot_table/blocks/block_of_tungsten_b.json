@@ -8,7 +8,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "houseki:block_of_tungsten"
+          "name": "houseki:block_of_tungsten_b"
         }
       ],
       "rolls": 1

@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "key": {
     "#": "houseki:tungsten",
-    "X": "houseki:block_of_tungsten"
+    "X": "houseki:block_of_tungsten_b"
   },
   "pattern": [
     " # ",
