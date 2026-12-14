@@ -33,9 +33,10 @@ public class FoundryScreen extends AbstractContainerScreen<FoundryScreenHandler>
     }
 
     @Override
-    protected void extractMenuBackground(GuiGraphicsExtractor graphics) {
-        int x = (width - imageWidth) / 2;
-        int y = (height - imageHeight) / 2;
+    public void extractBackground(GuiGraphicsExtractor graphics) {
+        super.extractBackground(graphics);
+        int x = leftPos;
+        int y = topPos;
 
         graphics.blit(GuiPipeline.TEXTURED, GUI_TEXTURE, x, y, 0, 0, 176, 176, 256, 256);
 
