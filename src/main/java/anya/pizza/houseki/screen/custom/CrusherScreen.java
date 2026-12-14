@@ -26,9 +26,11 @@ public class CrusherScreen extends AbstractContainerScreen<CrusherScreenHandler>
     }
 
     @Override
-    protected void extractMenuBackground(GuiGraphicsExtractor graphics) {
-        int x = (width - imageWidth) / 2;
-        int y = (height - 196) / 2;
+    public void extractBackground(GuiGraphicsExtractor graphics) {
+        super.extractBackground(graphics);
+        int x = leftPos;
+        // The input slot sits above the menu origin.
+        int y = topPos - 10;
 
         graphics.blit(GuiPipeline.TEXTURED, GUI_TEXTURE, x, y, 0, 0, 176, 176, 256, 256);
         renderProgressArrow(graphics, x, y);
