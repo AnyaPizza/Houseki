@@ -3,8 +3,8 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.150'
 }
 
-version = rootProject.mod_version
-group = rootProject.group
+version = 'v'+project.mod_version + '+' + project.mod_minecraft_version
+group = project.maven_group
 
 base {
     archivesName = 'houseki-neoforge'
