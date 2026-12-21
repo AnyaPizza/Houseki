@@ -54,10 +54,15 @@ dependencies {
 }
 
 processResources {
-	inputs.property "version", project.version
+	inputs.property "version", project.version.toString()
 
 	filesMatching("fabric.mod.json") {
-		expand "version": project.version
+		expand "version": project.version.toString(),
+                "minecraftVersion": project.minecraft_version_range,
+                "jeiVersion": ">=${project.jei_version}",
+                "reiVersion": ">=${project.rei_version}",
+                "modmenuVersion": ">=${project.modmenu_version}"
+
 	}
 }
 

@@ -5,11 +5,11 @@
 	"name": "Houseki",
 	"description": "A mod adding new ores and things that try to keep to their real-life counterparts.",
 	"authors": [
-		"AnyaPizza"
+		"AnyaPizza",
+		"shdy"
 	],
 	"contributors": [
 		"TheCodeMonkey",
-		"shdy",
 		"Petal"
 	],
 	"contact": {
@@ -21,41 +21,32 @@
 	"environment": "*",
 	"entrypoints": {
 		"atlas": ["anya.pizza.houseki.compat.atlas.HousekiAtlasPlugin"],
-		"main": [
-			"anya.pizza.houseki.HousekiFabric"
-		],
-		"fabric-datagen": [
-			"anya.pizza.houseki.HousekiDataGenerator"
-		],
-		"jei_mod_plugin": [
-			"anya.pizza.houseki.compat.jei.HousekiJeiPlugin"
-		],
-		"rei_client": [
-			"anya.pizza.houseki.compat.rei.HousekiReiPlugin"
-		],
-		"client": [
-			"anya.pizza.houseki.HousekiClient"
-		]
+		"main": ["anya.pizza.houseki.HousekiFabric"],
+		"fabric-datagen": ["anya.pizza.houseki.HousekiDataGenerator"],
+		"jei_mod_plugin": ["anya.pizza.houseki.compat.jei.HousekiJeiPlugin"],
+		"rei_client": ["anya.pizza.houseki.compat.rei.HousekiReiPlugin"],
+		"client": ["anya.pizza.houseki.HousekiClient"]
 	},
 	"mixins": [
 		"houseki.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "26.4",
+		"minecraft": "${minecraftVersion}",
 		"java": ">=25",
 		"fabric-api": "*"
 	},
 	"suggests": {
 		"atlas": ">=0.3.1",
-		"jei": ">=32.3.0",
-		"modmenu": ">=22.0.0-rc.1"
+		"jei": "${jeiVersion}",
+		"rei": "${reiVersion}",
+		"modmenu": "${modmenuVersion}"
 	},
 	"custom": {
 		"modmenu": {
 			"links": {
 				"modmenu.modrinth": "https://modrinth.com/user/AnyaPizza",
-				"modmenu.wiki": "https://modrinth.com/mod/houseki"
+				"modmenu.wiki": "https://github.com/AnyaPizza/Houseki/wiki"
 			},
 			"update_checker": true
 		}

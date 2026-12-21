@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Houseki/Block Loot Tables
+// 26.4.1	-999999999-01-01T00:00:00	Houseki/Block Loot Tables
 2e5000f8695ba2ab5b87e86ff4ab60e06087f02a data/houseki/loot_table/blocks/aluminum_door.json
 cea533f6df645d735d616be1670d1987a2d96de8 data/houseki/loot_table/blocks/aluminum_glass.json
 e0c40e10defd83a8f0d2bd9fe5bc73b832f16288 data/houseki/loot_table/blocks/aluminum_glass_pane.json
