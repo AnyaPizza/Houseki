@@ -26,7 +26,7 @@ side = "BOTH"
 [[dependencies.houseki]]
 modId = "neoforge"
 type = "required"
-versionRange = "[${neoForgeVersion},)"
+versionRange = "[${neoForgeVersion}]"
 ordering = "NONE"
 side = "BOTH"
 

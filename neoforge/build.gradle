@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.150'
 }
 
-version = 'v'+project.mod_version + '+' + project.mod_minecraft_version
+version = project.mod_version
 group = project.maven_group
 
 base {
@@ -66,7 +66,7 @@ tasks.processResources {
 }
 
 tasks.jar {
-    destinationDirectory = rootProject.layout.buildDirectory.dir('libs')
+    destinationDirectory = rootProject.layout.buildDirectory.dir('libs/neoforge')
     archiveVersion = "${project.version}+${rootProject.minecraft_version}"
     from rootProject.file('LICENSE.md')
 }
