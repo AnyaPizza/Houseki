@@ -58,6 +58,12 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.createTrivialCube(ModBlocks.BISMUTH_BLOCK);
         blockStateModelGenerator.createTrivialCube(ModBlocks.BISMUTH_ORE);
         blockStateModelGenerator.createTrivialCube(ModBlocks.SUGILITE_ORE);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.GYPSUM_ORE);
+        BlockModelGenerators.BlockFamilyProvider gypsumBrickPool = blockStateModelGenerator.family(ModBlocks.GYPSUM_BRICKS);
+        BlockModelGenerators.BlockFamilyProvider gypsumPool = blockStateModelGenerator.family(ModBlocks.GYPSUM);
+        BlockModelGenerators.BlockFamilyProvider polishedGypsumPool = blockStateModelGenerator.family(ModBlocks.POLISHED_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.CHISELED_GYPSUM);
+
 
         blockStateModelGenerator.createFurnace(ModBlocks.CRUSHER, TexturedModel.ORIENTABLE_ONLY_TOP);
         blockStateModelGenerator.createFurnace(ModBlocks.FOUNDRY, TexturedModel.ORIENTABLE_ONLY_TOP);
@@ -80,6 +86,15 @@ public class ModModelProvider extends FabricModelProvider {
         slatePool.wall(ModBlocks.SLATE_WALL);
         slateTilesPool.wall(ModBlocks.SLATE_TILE_WALL);
         polishedSlatePool.wall(ModBlocks.POLISHED_SLATE_WALL);
+        gypsumPool.stairs(ModBlocks.GYPSUM_STAIRS);
+        gypsumBrickPool.stairs(ModBlocks.GYPSUM_BRICK_STAIRS);
+        polishedGypsumPool.stairs(ModBlocks.POLISHED_GYPSUM_STAIRS);
+        gypsumPool.slab(ModBlocks.GYPSUM_SLAB);
+        gypsumBrickPool.slab(ModBlocks.GYPSUM_BRICK_SLAB);
+        polishedGypsumPool.slab(ModBlocks.POLISHED_GYPSUM_SLAB);
+        gypsumPool.wall(ModBlocks.GYPSUM_WALL);
+        gypsumBrickPool.wall(ModBlocks.GYPSUM_BRICK_WALL);
+        polishedGypsumPool.wall(ModBlocks.POLISHED_GYPSUM_WALL);
     }
 
     @Override
@@ -106,6 +121,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(ModItems.NICKEL_POWDER, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.SUGILITE, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.BISMUTH, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(ModItems.GYPSUM_DUST, ModelTemplates.FLAT_ITEM);
 
         itemModelGenerator.generateFlatItem(ModItems.TUNGSTEN_DRILL_BIT, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(ModItems.SIMPLE_DRILL_HEAD, ModelTemplates.FLAT_ITEM);

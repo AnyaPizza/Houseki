@@ -73,6 +73,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 CrusherRecipeBuilder.create(Ingredient.of(Blocks.SULFUR), ModItems.SULFUR_POWDER, 250).chance(0.5)
                                 .auxiliary(ModItems.SULFUR_POWDER).save(output, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("houseki", "sulfur_crushing")));
 
+                CrusherRecipeBuilder.create(Ingredient.of(ModBlocks.GYPSUM_ORE), ModItems.GYPSUM_DUST, 250).chance(1)
+                        .auxiliary(ModItems.GYPSUM_DUST).save(output, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("houseki", "gypsum_ore_crushing")));
+
                 // Crushing recipes WITHOUT an auxiliary output
                 CrusherRecipeBuilder.create(Ingredient.of(Items.COBBLESTONE), Items.GRAVEL, 100)
                         .save(output, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("houseki", "cobblestone_crushing")));
@@ -124,6 +127,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 nineBlockStorageRecipes(RecipeCategory.BUILDING_BLOCKS, ModItems.METEORIC_IRON_INGOT, RecipeCategory.DECORATIONS, ModBlocks.BLOCK_OF_METEORIC_IRON);
                 nineBlockStorageRecipes(RecipeCategory.BUILDING_BLOCKS, ModItems.SUGILITE, RecipeCategory.DECORATIONS, ModBlocks.SUGILITE_BLOCK);
                 nineBlockStorageRecipes(RecipeCategory.BUILDING_BLOCKS, ModItems.BISMUTH, RecipeCategory.DECORATIONS, ModBlocks.BISMUTH_BLOCK);
+                nineBlockStorageRecipes(RecipeCategory.BUILDING_BLOCKS, ModItems.GYPSUM_DUST, RecipeCategory.DECORATIONS, ModBlocks.GYPSUM);
 
                 // Smelting Recipes
                 oreSmelting(ALUMINUM_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.ALUMINUM, 0.5f, 200, "aluminum");
@@ -349,6 +353,19 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SLATE_SLAB, ModBlocks.SLATE, 2);
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SLATE_WALL, ModBlocks.SLATE, 1);
 
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_GYPSUM, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICKS, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICK_STAIRS, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICK_SLAB, ModBlocks.GYPSUM, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICK_WALL, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM_STAIRS, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM_SLAB, ModBlocks.GYPSUM, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM_WALL, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_STAIRS, ModBlocks.GYPSUM, 1);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_SLAB, ModBlocks.GYPSUM, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_WALL, ModBlocks.GYPSUM, 1);
+
                 // Crafting Recipes
                 chiseled(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_LIMESTONE, ModBlocks.LIMESTONE_SLAB);
                 twoByTwoPacker(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIMESTONE_BRICKS, ModBlocks.LIMESTONE);
@@ -358,6 +375,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_SLATE, ModBlocks.SLATE_TILES);
                 twoByTwoPacker(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BAUXITE, ModItems.CRUSHED_BAUXITE);
                 stainedGlassPaneFromStainedGlass(ModBlocks.ALUMINUM_GLASS_PANE, ModBlocks.ALUMINUM_GLASS);
+                chiseled(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_GYPSUM, ModBlocks.GYPSUM_SLAB);
+                twoByTwoPacker(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICKS, ModBlocks.GYPSUM);
+                polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM, ModBlocks.GYPSUM_BRICKS);
 
                 // Slab Recipes
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIMESTONE_SLAB, ModBlocks.LIMESTONE);
@@ -366,6 +386,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SLATE_SLAB, ModBlocks.SLATE);
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SLATE_TILE_SLAB, ModBlocks.SLATE_TILES);
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_SLATE_SLAB, ModBlocks.POLISHED_SLATE);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_SLAB, ModBlocks.GYPSUM);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICK_SLAB, ModBlocks.GYPSUM_BRICKS);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM_SLAB, ModBlocks.POLISHED_GYPSUM);
 
                 // Wall Recipes
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIMESTONE_WALL, ModBlocks.LIMESTONE);
@@ -374,6 +397,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SLATE_WALL, ModBlocks.SLATE);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SLATE_TILE_WALL, ModBlocks.SLATE_TILES);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_SLATE_WALL, ModBlocks.POLISHED_SLATE);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_WALL, ModBlocks.GYPSUM);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GYPSUM_BRICK_WALL, ModBlocks.GYPSUM_BRICKS);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GYPSUM_WALL, ModBlocks.POLISHED_GYPSUM);
 
                 // Stair Recipes
                 stairBuilder(ModBlocks.LIMESTONE_STAIRS, Ingredient.of(ModBlocks.LIMESTONE)).unlockedBy(getHasName(ModBlocks.LIMESTONE), has(ModBlocks.LIMESTONE)).save(output);
@@ -382,6 +408,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stairBuilder(ModBlocks.SLATE_STAIRS, Ingredient.of(ModBlocks.SLATE)).unlockedBy(getHasName(ModBlocks.SLATE), has(ModBlocks.SLATE)).save(output);
                 stairBuilder(ModBlocks.SLATE_TILE_STAIRS, Ingredient.of(ModBlocks.SLATE_TILES)).unlockedBy(getHasName(ModBlocks.SLATE_TILES), has(ModBlocks.SLATE_TILES)).save(output);
                 stairBuilder(ModBlocks.POLISHED_SLATE_STAIRS, Ingredient.of(ModBlocks.POLISHED_SLATE)).unlockedBy(getHasName(ModBlocks.POLISHED_SLATE), has(ModBlocks.POLISHED_SLATE)).save(output);
+                stairBuilder(ModBlocks.GYPSUM_STAIRS, Ingredient.of(ModBlocks.GYPSUM)).unlockedBy(getHasName(ModBlocks.GYPSUM), has(ModBlocks.GYPSUM)).save(output);
+                stairBuilder(ModBlocks.GYPSUM_BRICK_STAIRS, Ingredient.of(ModBlocks.GYPSUM_BRICKS)).unlockedBy(getHasName(ModBlocks.GYPSUM_BRICKS), has(ModBlocks.GYPSUM_BRICKS)).save(output);
+                stairBuilder(ModBlocks.POLISHED_GYPSUM_STAIRS, Ingredient.of(ModBlocks.POLISHED_GYPSUM)).unlockedBy(getHasName(ModBlocks.POLISHED_GYPSUM), has(ModBlocks.POLISHED_GYPSUM)).save(output);
 
                 // Door Recipes
                 doorBuilder(ModBlocks.ALUMINUM_DOOR, Ingredient.of(ModItems.ALUMINUM)).unlockedBy(getHasName(ModItems.ALUMINUM), has(ModItems.ALUMINUM)).save(output);

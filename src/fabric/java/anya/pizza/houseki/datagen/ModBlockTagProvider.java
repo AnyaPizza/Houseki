@@ -71,6 +71,20 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.POLISHED_SLATE_STAIRS))
                 .add(ModBlocks.create(ModBlocks.POLISHED_SLATE_WALL))
                 .add(ModBlocks.create(ModBlocks.CHISELED_SLATE))
+                .add(ModBlocks.create(ModBlocks.GYPSUM))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_ORE))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_SLAB))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_STAIRS))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_WALL))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICKS))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICK_SLAB))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICK_STAIRS))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICK_WALL))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM_SLAB))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM_STAIRS))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM_WALL))
+                .add(ModBlocks.create(ModBlocks.CHISELED_GYPSUM))
                 .add(ModBlocks.create(ModBlocks.BLOCK_OF_STEEL))
                 .add(ModBlocks.create(ModBlocks.BLOCK_OF_CAST_STEEL))
                 .add(ModBlocks.create(ModBlocks.METEORIC_IRON))
@@ -113,7 +127,8 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.BISMUTH_BLOCK))
                 .add(ModBlocks.create(ModBlocks.BISMUTH_ORE))
                 .add(ModBlocks.create(ModBlocks.SUGILITE_BLOCK))
-                .add(ModBlocks.create(ModBlocks.SUGILITE_ORE));
+                .add(ModBlocks.create(ModBlocks.SUGILITE_ORE))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_ORE));
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.create(ModBlocks.PINKU_ORE))
@@ -158,7 +173,10 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.POLISHED_LIMESTONE_WALL))
                 .add(ModBlocks.create(ModBlocks.SLATE_WALL))
                 .add(ModBlocks.create(ModBlocks.SLATE_TILE_WALL))
-                .add(ModBlocks.create(ModBlocks.POLISHED_SLATE_WALL));
+                .add(ModBlocks.create(ModBlocks.POLISHED_SLATE_WALL))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_WALL))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICK_WALL))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM_WALL));
 
         tag(BlockTags.STAIRS)
                 .add(ModBlocks.create(ModBlocks.LIMESTONE_STAIRS))
@@ -166,7 +184,10 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.LIMESTONE_BRICK_STAIRS))
                 .add(ModBlocks.create(ModBlocks.SLATE_STAIRS))
                 .add(ModBlocks.create(ModBlocks.POLISHED_SLATE_STAIRS))
-                .add(ModBlocks.create(ModBlocks.SLATE_TILE_STAIRS));
+                .add(ModBlocks.create(ModBlocks.SLATE_TILE_STAIRS))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_STAIRS))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM_STAIRS))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICK_STAIRS));
 
         tag(BlockTags.SLABS)
                 .add(ModBlocks.create(ModBlocks.LIMESTONE_SLAB))
@@ -174,7 +195,10 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.LIMESTONE_BRICK_SLAB))
                 .add(ModBlocks.create(ModBlocks.SLATE_SLAB))
                 .add(ModBlocks.create(ModBlocks.POLISHED_SLATE_SLAB))
-                .add(ModBlocks.create(ModBlocks.SLATE_TILE_SLAB));
+                .add(ModBlocks.create(ModBlocks.SLATE_TILE_SLAB))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_SLAB))
+                .add(ModBlocks.create(ModBlocks.POLISHED_GYPSUM_SLAB))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_BRICK_SLAB));
 
         tag(ModTags.Blocks.PREMIUM_DRILL_MINEABLE)
                 .addTag(BlockTags.MINEABLE_WITH_PICKAXE)
@@ -214,6 +238,7 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.DEEPSLATE_PLATINUM_ORE))
                 .add(ModBlocks.create(ModBlocks.NETHERRACK_PLATINUM_ORE))
                 .add(ModBlocks.create(ModBlocks.BISMUTH_ORE))
-                .add(ModBlocks.create(ModBlocks.SUGILITE_ORE));
+                .add(ModBlocks.create(ModBlocks.SUGILITE_ORE))
+                .add(ModBlocks.create(ModBlocks.GYPSUM_ORE));
     }
 }

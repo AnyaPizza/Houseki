@@ -20,25 +20,26 @@ If you are using the Fabric version, then you'll need the [Fabric API](https://m
 ## Don't forget to check out the Wiki for help!
 
 ---
-| Ore & Materials   | Location                     | Equivalent          | Full Set Bonus    |
-|-------------------|:----------------------------:|:-------------------:|------------------:|
-| **Pinku**         | The End                      | Way Above Netherite | N/A               |
-| **Rainbow Pyrite**| Coal, Bauxite, and Sandstone | Iron                | Luck II           |
-| **Wolframite**    | Granite Deposits             | N/A                 | N/A               |
-| **Scheelite**     | Nether up to Y 64            | N/A                 | N/A               |
-| **Tugsten**       | Crafting                     | Netherite           | Fire Resistance V |
-| **Sapphire**      | Overworld Y < 30             | Diamond             | Resistance V      |
-| **Aluminum**      | Smelting/Blasting            | Iron                | N/A               |
-| **Jadite**        | Slate Deposits               | Netherite           | Regeneration II   |
-| **Nephrite**      | Limestone Deposits           | Diamond             | Regeneration      |
-| **Platinum**      | Copper Viens, Meteorites, Nether | Netherite       | Absorption II     |
-| **Crude Iron**    | Blasting                     | N/A                 | N/A               |
-| **Steel**         | Blasting                     | N/A                 | N/A               |
-| **Cast Steel**    | Casting                      | Better than Diamond | Strength II       |
-| **Nickel Powder** | Crushing                     | N/A                 | N/A               |
-| **Meteoric Iron** | Meteorites                   | Close to Netherite  | Saturation        |
-| **Bismuth**       | Overworld above Deepslate    | N/A                 | N/A               |
-| **Sugilite**      | Nether up to Y 11            | N/A                 | N/A               |
+| Ore & Materials    |             Location             | Equivalent          | Full Set Bonus    |
+|--------------------|:--------------------------------:|:-------------------:|------------------:|
+| **Pinku**          |             The End              | Way Above Netherite | N/A               |
+| **Rainbow Pyrite** |   Coal, Bauxite, and Sandstone   | Iron                | Luck II           |
+| **Wolframite**     |         Granite Deposits         | N/A                 | N/A               |
+| **Scheelite**      |        Nether up to Y 64         | N/A                 | N/A               |
+| **Tugsten**        |             Crafting             | Netherite           | Fire Resistance V |
+| **Sapphire**       |         Overworld Y < 30         | Diamond             | Resistance V      |
+| **Aluminum**       |        Smelting/Blasting         | Iron                | N/A               |
+| **Jadite**         |          Slate Deposits          | Netherite           | Regeneration II   |
+| **Nephrite**       |        Limestone Deposits        | Diamond             | Regeneration      |
+| **Platinum**       | Copper Viens, Meteorites, Nether | Netherite       | Absorption II     |
+| **Crude Iron**     |             Blasting             | N/A                 | N/A               |
+| **Steel**          |             Blasting             | N/A                 | N/A               |
+| **Cast Steel**     |             Casting              | Better than Diamond | Strength II       |
+| **Nickel Powder**  |             Crushing             | N/A                 | N/A               |
+| **Meteoric Iron**  |            Meteorites            | Close to Netherite  | Saturation        |
+| **Bismuth**        |    Overworld above Deepslate     | N/A                 | N/A               |
+| **Sugilite**       |        Nether up to Y 11         | N/A                 | N/A               |
+| **Gypsum**         |       Limestone Deposites        | N/A                 | N/A               |
 
 ---
 
@@ -75,5 +76,4 @@ The **Crusher** and the **Foundry**
 Please refer to the license for usage in Modpacks and other uses. Thank you!
 
 
-This is my first mod and attempt at pixel art. So I do apologize for any problems and bad artwork.
 This is my first mod and attempt at pixel art. So I do apologize for any problems and bad artwork.

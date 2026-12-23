@@ -14,7 +14,7 @@ This license applies to all parts of Houseki, unless a separate license is expli
 
 ## 2\. General Rule
 
-All rights are reserved by AnyaPizza.
+All rights are reserved by AnyaPizza and shdy.
 
 You may not copy, modify, distribute, rehost, sublicense, sell, publish, or create public derivative works of any part of Houseki except where this license explicitly permits it.
 
@@ -28,7 +28,7 @@ You may download, install, and use official releases of Houseki for personal use
 
 You may include official, unmodified releases of Houseki in public or private modpacks without prior permission, provided that all of the following conditions are met:
 
-* You give correct and visible credit to Houseki by AnyaPizza
+* You give correct and visible credit to Houseki by AnyaPizza and shdy
 * You do not claim that the modpack or its authors created, own, or are officially endorsed by Houseki
 * You do not use the name "Houseki" in the modpack title, branding, or primary marketing without prior written permission from AnyaPizza
 * You do not distribute the mod as a standalone reupload, mirror, or alternative download
@@ -38,7 +38,7 @@ You may include official, unmodified releases of Houseki in public or private mo
 
 You may use Houseki in videos, livestreams, screenshots, reviews, tutorials, and similar media without prior permission, provided that:
 
-* You give correct credit to Houseki by AnyaPizza
+* You give correct credit to Houseki by AnyaPizza and shdy
 * You do not link to unauthorized reposts, mirrors, or third-party reuploads
 * You do not imply sponsorship, endorsement, or official affiliation unless AnyaPizza has explicitly agreed to it in writing
 
@@ -67,9 +67,9 @@ Unless AnyaPizza gives prior written permission, you may not:
 
 ## 5\. Official Distribution
 
-Official releases of Houseki are only those published by AnyaPizza through official channels designated by AnyaPizza.
+Official releases of Houseki are only those published by AnyaPizza and/or shdy through official channels designated by AnyaPizza and shdy.
 
-Unless AnyaPizza states otherwise, the official public distribution channel is:
+Unless AnyaPizza or shdy states otherwise, the official public distribution channel is:
 
 * Modrinth: [OFFICIAL MODRINTH URL](https://modrinth.com/mod/houseki)
 
@@ -80,7 +80,7 @@ Any other public upload, mirror, or repost is unauthorized.
 Where this license requires credit, the credit must reasonably identify:
 
 * the mod name: Houseki
-* the copyright holder: AnyaPizza
+* the copyright holder: AnyaPizza, shdy
 * the official source: [OFFICIAL MODRINTH URL](https://modrinth.com/mod/houseki)
 
 ## 7\. No Warranty
@@ -89,7 +89,7 @@ Houseki is provided "as is", without warranty of any kind, express or implied, i
 
 ## 8\. Limitation of Liability
 
-To the maximum extent permitted by applicable law, AnyaPizza shall not be liable for any claim, damages, or other liability, whether in contract, tort, or otherwise, arising from or related to Houseki or the use of or inability to use Houseki.
+To the maximum extent permitted by applicable law, AnyaPizza or shdy shall not be liable for any claim, damages, or other liability, whether in contract, tort, or otherwise, arising from or related to Houseki or the use of or inability to use Houseki.
 
 ## 9\. Termination
 
@@ -99,5 +99,5 @@ Upon termination, you must stop any use or distribution that is no longer permit
 
 ## 10\. Reservation of Rights
 
-Any right not expressly granted by this license is reserved by AnyaPizza.
+Any right not expressly granted by this license is reserved by AnyaPizza and shdy.
 

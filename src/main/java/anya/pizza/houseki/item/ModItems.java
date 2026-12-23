@@ -39,6 +39,7 @@ public class ModItems {
     public static final Item METEORIC_IRON_INGOT = registerItem("meteoric_iron_ingot", Item::new);
     public static final Item SUGILITE = registerItem("sugilite", setting -> new Item(setting.trimMaterial(ModTrimMaterials.SUGILITE)));
     public static final Item BISMUTH = registerItem("bismuth", setting -> new Item(setting.trimMaterial(ModTrimMaterials.BISMUTH)));
+    public static final Item GYPSUM_DUST = registerItem("gypsum_dust", setting -> new BoneMealItem(new Item.Properties()));
 
     public static final Item TUNGSTEN_DRILL_BIT = registerItem("tungsten_drill_bit", setting -> new Item(setting.fireResistant()));
     public static final Item SIMPLE_DRILL_HEAD = registerItem("simple_drill_head", Item::new);

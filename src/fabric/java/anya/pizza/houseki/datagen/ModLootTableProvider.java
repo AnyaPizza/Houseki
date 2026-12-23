@@ -73,6 +73,20 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.BISMUTH_ORE);
         dropSelf(ModBlocks.SUGILITE_BLOCK);
         dropSelf(ModBlocks.SUGILITE_ORE);
+        dropSelf(ModBlocks.GYPSUM_ORE);
+        dropSelf(ModBlocks.GYPSUM);
+        dropSelf(ModBlocks.POLISHED_GYPSUM);
+        dropSelf(ModBlocks.CHISELED_GYPSUM);
+        dropSelf(ModBlocks.GYPSUM_BRICKS);
+        dropSelf(ModBlocks.GYPSUM_BRICK_STAIRS);
+        dropSelf(ModBlocks.GYPSUM_STAIRS);
+        dropSelf(ModBlocks.POLISHED_GYPSUM_STAIRS);
+        dropSelf(ModBlocks.POLISHED_GYPSUM_WALL);
+        dropSelf(ModBlocks.GYPSUM_WALL);
+        dropSelf(ModBlocks.GYPSUM_BRICK_WALL);
+        add(ModBlocks.GYPSUM_SLAB, createSlabItemTable(ModBlocks.GYPSUM_SLAB));
+        add(ModBlocks.POLISHED_GYPSUM_SLAB, createSlabItemTable(ModBlocks.POLISHED_GYPSUM_SLAB));
+        add(ModBlocks.GYPSUM_BRICK_SLAB, createSlabItemTable(ModBlocks.GYPSUM_BRICK_SLAB));
 
         //Block drops other stuff.
         add(ModBlocks.WOLFRAMITE_ORE, LightOreDrops(ModBlocks.WOLFRAMITE_ORE, ModItems.WOLFRAMITE));

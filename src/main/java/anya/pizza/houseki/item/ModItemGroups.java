@@ -163,9 +163,10 @@ public class ModItemGroups {
                         entries.accept(ModItems.NICKEL_POWDER);
                         entries.accept(ModItems.SUGILITE);
                         entries.accept(ModItems.BISMUTH);
+                        entries.accept(ModItems.GYPSUM_DUST);
                         entries.accept(ModItems.DRILL_UPGRADE_SMITHING_TEMPLATE);
-                        entries.accept(ModItems.TUNGSTEN_DRILL_BIT);
 
+                        entries.accept(ModItems.TUNGSTEN_DRILL_BIT);
                         entries.accept(ModItems.DIAMOND_DRILL_BIT);
                         entries.accept(ModItems.SIMPLE_DRILL_HEAD);
                         entries.accept(ModItems.ENHANCED_DRILL_HEAD);
@@ -174,8 +175,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.SIMPLE_TUNGSTEN_DRILL);
                         entries.accept(ModItems.ENHANCED_TUNGSTEN_DRILL);
                         entries.accept(ModItems.ADVANCED_TUNGSTEN_DRILL);
-                        entries.accept(ModItems.PREMIUM_TUNGSTEN_DRILL);
 
+                        entries.accept(ModItems.PREMIUM_TUNGSTEN_DRILL);
                         entries.accept(ModItems.SIMPLE_DIAMOND_DRILL);
                         entries.accept(ModItems.ENHANCED_DIAMOND_DRILL);
                         entries.accept(ModItems.ADVANCED_DIAMOND_DRILL);
@@ -184,8 +185,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.RAINBOW_PYRITE_SPEAR);
                         entries.accept(ModItems.TUNGSTEN_SPEAR);
                         entries.accept(ModItems.ALUMINUM_SPEAR);
-                        entries.accept(ModItems.SAPPHIRE_SPEAR);
 
+                        entries.accept(ModItems.SAPPHIRE_SPEAR);
                         entries.accept(ModItems.NEPHRITE_SPEAR);
                         entries.accept(ModItems.JADEITE_SPEAR);
                         entries.accept(ModItems.PLATINUM_SPEAR);
@@ -194,8 +195,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.INGOT_CAST);
                         entries.accept(ModItems.PICKAXE_HEAD_CAST);
                         entries.accept(ModItems.AXE_HEAD_CAST);
-                        entries.accept(ModItems.SHOVEL_HEAD_CAST);
 
+                        entries.accept(ModItems.SHOVEL_HEAD_CAST);
                         entries.accept(ModItems.SWORD_HEAD_CAST);
                         entries.accept(ModItems.HOE_HEAD_CAST);
                         entries.accept(ModItems.SPEAR_HEAD_CAST);
@@ -204,8 +205,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.LEGGINGS_CAST);
                         entries.accept(ModItems.BOOTS_CAST);
                         entries.accept(ModItems.CS_PICKAXE_HEAD);
-                        entries.accept(ModItems.CS_AXE_HEAD);
 
+                        entries.accept(ModItems.CS_AXE_HEAD);
                         entries.accept(ModItems.CS_SHOVEL_HEAD);
                         entries.accept(ModItems.CS_SWORD_HEAD);
                         entries.accept(ModItems.CS_HOE_HEAD);
@@ -214,8 +215,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.MI_AXE_HEAD);
                         entries.accept(ModItems.MI_SHOVEL_HEAD);
                         entries.accept(ModItems.MI_SWORD_HEAD);
-                        entries.accept(ModItems.MI_HOE_HEAD);
 
+                        entries.accept(ModItems.MI_HOE_HEAD);
                         entries.accept(ModItems.MI_SPEAR_HEAD);
 
                     }).build());
@@ -291,6 +292,21 @@ public class ModItemGroups {
                         entries.accept(ModBlocks.POLISHED_SLATE_SLAB);
                         entries.accept(ModBlocks.POLISHED_SLATE_WALL);
                         entries.accept(ModBlocks.CHISELED_SLATE);
+
+                        entries.accept(ModBlocks.GYPSUM);
+                        entries.accept(ModBlocks.GYPSUM_ORE);
+                        entries.accept(ModBlocks.GYPSUM_STAIRS);
+                        entries.accept(ModBlocks.GYPSUM_SLAB);
+                        entries.accept(ModBlocks.GYPSUM_WALL);
+                        entries.accept(ModBlocks.GYPSUM_BRICKS);
+                        entries.accept(ModBlocks.GYPSUM_BRICK_STAIRS);
+                        entries.accept(ModBlocks.GYPSUM_BRICK_SLAB);
+                        entries.accept(ModBlocks.GYPSUM_BRICK_WALL);
+                        entries.accept(ModBlocks.POLISHED_GYPSUM);
+                        entries.accept(ModBlocks.POLISHED_GYPSUM_STAIRS);
+                        entries.accept(ModBlocks.POLISHED_GYPSUM_SLAB);
+                        entries.accept(ModBlocks.POLISHED_GYPSUM_WALL);
+                        entries.accept(ModBlocks.CHISELED_GYPSUM);
 
                         entries.accept(ModBlocks.BLOCK_OF_STEEL);
                         entries.accept(ModBlocks.BLOCK_OF_CAST_STEEL);

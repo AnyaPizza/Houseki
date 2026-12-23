@@ -225,6 +225,7 @@ public class ModLootTableModifiers {
                     .add(LootItem.lootTableItem(ModItems.CRUSHED_BAUXITE).setWeight(15).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 4))))
                     .add(LootItem.lootTableItem(ModItems.NEPHRITE).setWeight(14).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 3))))
                     .add(LootItem.lootTableItem(ModBlocks.CHISELED_LIMESTONE).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))))
+                    .add(LootItem.lootTableItem(ModBlocks.CHISELED_GYPSUM).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))))
                     .add(LootItem.lootTableItem(ModItems.ALUMINUM_HORSE_ARMOR).setWeight(10))
                     .add(LootItem.lootTableItem(ModItems.SAPPHIRE_HORSE_ARMOR).setWeight(5))
                     .add(LootItem.lootTableItem(ModItems.PICKAXE_HEAD_CAST).setWeight(1))
@@ -294,7 +295,8 @@ public class ModLootTableModifiers {
                     .add(LootItem.lootTableItem(ModItems.SCHEELITE).setWeight(10))
                     .add(LootItem.lootTableItem(ModItems.CRUSHED_BAUXITE).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 4))))
                     .add(LootItem.lootTableItem(ModItems.NEPHRITE).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 3))))
-                    .add(LootItem.lootTableItem(ModBlocks.CHISELED_LIMESTONE).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))));
+                    .add(LootItem.lootTableItem(ModBlocks.CHISELED_LIMESTONE).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))))
+                    .add(LootItem.lootTableItem(ModBlocks.CHISELED_GYPSUM).setWeight(10).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))));
             addPool.accept(poolBuilder.build());
         }
 
@@ -447,7 +449,9 @@ public class ModLootTableModifiers {
                     .add(LootItem.lootTableItem(ModItems.ALUMINUM).setWeight(1))
                     .add(LootItem.lootTableItem(ModItems.CRUSHED_BAUXITE).setWeight(1))
                     .add(LootItem.lootTableItem(ModBlocks.LIMESTONE).setWeight(2))
+                    .add(LootItem.lootTableItem(ModBlocks.GYPSUM).setWeight(2))
                     .add(LootItem.lootTableItem(ModBlocks.LIMESTONE_BRICKS).setWeight(2))
+                    .add(LootItem.lootTableItem(ModBlocks.GYPSUM_BRICKS).setWeight(2))
                     .add(LootItem.lootTableItem(ModBlocks.SLATE).setWeight(2))
                     .add(LootItem.lootTableItem(ModBlocks.SLATE_TILES).setWeight(2));
             addPool.accept(poolBuilder.build());

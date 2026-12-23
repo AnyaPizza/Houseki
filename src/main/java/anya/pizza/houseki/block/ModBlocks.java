@@ -55,23 +55,6 @@ public class ModBlocks {
     public static final Block BLOCK_OF_ALUMINUM = registerBlock("block_of_aluminum",
             properties -> new Block(properties.mapColor(MapColor.SNOW).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(8, 500).sound(BlockSoundSets.METAL)));
 
-    public static final Block ALUMINUM_GLASS = registerBlock("aluminum_glass",
-            properties -> new TransparentBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(BlockSoundSets.GLASS)
-                    .noOcclusion().isValidSpawn((_, _, _, _) -> false).isRedstoneConductor((_, _, _) -> false).isSuffocating((_, _, _) -> false)) {
-                @Override
-                public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
-                    return super.getVisualShape(state, world, pos, context);
-                }
-            });
-
-    public static final Block ALUMINUM_GLASS_PANE = registerBlock("aluminum_glass_pane",
-            properties -> new IronBarsBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(BlockSoundSets.GLASS).noOcclusion()) {
-                @Override
-                public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
-                    return super.getVisualShape(state, world, pos, context);
-                }
-            });
-
     public static final Block BLOCK_OF_SAPPHIRE = registerBlock("block_of_sapphire",
             properties -> new Block(properties.mapColor(MapColor.COLOR_BLUE).requiresCorrectToolForDrops().strength(9, 500).sound(BlockSoundSets.NETHERITE_BLOCK)));
 
@@ -125,6 +108,18 @@ public class ModBlocks {
 
     public static final Block BISMUTH_BLOCK = registerBlock("bismuth_block",
             properties -> new Block(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectToolForDrops().strength(4F, 4F)));
+
+    public static final Block GYPSUM = registerBlock("gypsum",
+            properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
+
+    public static final Block GYPSUM_BRICKS = registerBlock("gypsum_bricks",
+            properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
+
+    public static final Block POLISHED_GYPSUM = registerBlock("polished_gypsum",
+            properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
+
+    public static final Block CHISELED_GYPSUM = registerBlock("chiseled_gypsum",
+            properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     //Adds Ore
     public static final Block PINKU_ORE = registerBlock("pinku_ore",
@@ -192,6 +187,10 @@ public class ModBlocks {
             properties -> new DropExperienceBlock(UniformInt.of(2, 5), properties
                     .mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2F, 3F)));
                         //Moh Scale 2
+    public static final Block GYPSUM_ORE = registerBlock("gypsum_ore",
+           properties -> new DropExperienceBlock(UniformInt.of(2, 5), properties
+                   .mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2F, 3F)));
+                        //Moh Scale 2
 
     //Stairs
     public static final Block LIMESTONE_STAIRS = registerBlock("limestone_stairs",
@@ -206,6 +205,12 @@ public class ModBlocks {
             properties -> new StairBlock(ModBlocks.POLISHED_SLATE.defaultBlockState(),properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
     public static final Block SLATE_TILE_STAIRS = registerBlock("slate_tile_stairs",
             properties -> new StairBlock(ModBlocks.SLATE_TILES.defaultBlockState(),properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
+    public static final Block GYPSUM_STAIRS = registerBlock("gypsum_stairs",
+            properties -> new StairBlock(ModBlocks.GYPSUM.defaultBlockState(),properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
+    public static final Block POLISHED_GYPSUM_STAIRS = registerBlock("polished_gypsum_stairs",
+            properties -> new StairBlock(ModBlocks.POLISHED_GYPSUM.defaultBlockState(),properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
+    public static final Block GYPSUM_BRICK_STAIRS = registerBlock("gypsum_brick_stairs",
+            properties -> new StairBlock(ModBlocks.GYPSUM_BRICKS.defaultBlockState(),properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
 
     //Slabs
     public static final Block LIMESTONE_SLAB = registerBlock("limestone_slab",
@@ -220,6 +225,12 @@ public class ModBlocks {
             properties -> new SlabBlock(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
     public static final Block SLATE_TILE_SLAB = registerBlock("slate_tile_slab",
             properties -> new SlabBlock(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
+    public static final Block GYPSUM_SLAB = registerBlock("gypsum_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
+    public static final Block POLISHED_GYPSUM_SLAB = registerBlock("polished_gypsum_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
+    public static final Block GYPSUM_BRICK_SLAB = registerBlock("gypsum_brick_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6)));
 
     //Walls
     public static final Block LIMESTONE_WALL = registerBlock("limestone_wall",
@@ -234,12 +245,36 @@ public class ModBlocks {
             properties -> new WallBlock(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6).forceSolidOn()));
     public static final Block SLATE_TILE_WALL = registerBlock("slate_tile_wall",
             properties -> new WallBlock(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6).forceSolidOn()));
+    public static final Block GYPSUM_WALL = registerBlock("gypsum_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6).forceSolidOn()));
+    public static final Block POLISHED_GYPSUM_WALL = registerBlock("polished_gypsum_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6).forceSolidOn()));
+    public static final Block GYPSUM_BRICK_WALL = registerBlock("gypsum_brick_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2, 6).forceSolidOn()));
 
     //Doors
     public static final Block ALUMINUM_DOOR = registerBlock("aluminum_door",
             properties -> new DoorBlock(BlockSetType.IRON, properties.mapColor(MapColor.SNOW).requiresCorrectToolForDrops().strength(5).noOcclusion().pushReaction(PushReaction.POPPED)));
     public static final Block ALUMINUM_TRAPDOOR = registerBlock("aluminum_trapdoor",
             properties -> new TrapDoorBlock(BlockSetType.IRON, properties.mapColor(MapColor.SNOW).requiresCorrectToolForDrops().strength(5).noOcclusion().isValidSpawn((_, _, _, _) -> false)));
+
+    //Glass
+    public static final Block ALUMINUM_GLASS = registerBlock("aluminum_glass",
+            properties -> new TransparentBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(BlockSoundSets.GLASS)
+                    .noOcclusion().isValidSpawn((_, _, _, _) -> false).isRedstoneConductor((_, _, _) -> false).isSuffocating((_, _, _) -> false)) {
+                @Override
+                public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
+                    return super.getVisualShape(state, world, pos, context);
+                }
+            });
+
+    public static final Block ALUMINUM_GLASS_PANE = registerBlock("aluminum_glass_pane",
+            properties -> new IronBarsBlock(properties.instrument(NoteBlockInstrument.HAT).strength(2, 1000).sound(BlockSoundSets.GLASS).noOcclusion()) {
+                @Override
+                public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
+                    return super.getVisualShape(state, world, pos, context);
+                }
+            });
 
     //Entity Blocks
     public static final Block CRUSHER = registerBlock("crusher",
