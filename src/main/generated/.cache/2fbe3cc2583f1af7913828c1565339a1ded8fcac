@@ -236,6 +236,7 @@ e9fe8fd6817ab13a158288d8a54e6a08a5b5e4e7 assets/houseki/items/pinku_pickaxe.json
 afdfffcd66ea20cbd88c42823f95a6ef2c0cb7a3 assets/houseki/items/pinku_spear.json
 a830b1575df923f2b818a4e70dcea080f9044640 assets/houseki/items/pinku_sword.json
 171c1fbe718501d1e1e5923ce89dbb84a29144a8 assets/houseki/items/pinku_upgrade_smithing_template.json
+7c0850c5b542a3b38fa264ee98a535c87afbd32a assets/houseki/items/plaster.json
 f304dee836cfd133afa29e843408d996bfa0f981 assets/houseki/items/platinum.json
 af275dcf814ead713939536eddd1578425f228f6 assets/houseki/items/platinum_axe.json
 0d357873629780964f06168ead8c25e92f8995eb assets/houseki/items/platinum_boots.json
@@ -855,6 +856,7 @@ fbfde6a45012c5e5292d3aa8912a259cfce02e9c assets/houseki/models/item/pinku_pickax
 9ba8e7b303564b1a0260c5f794cea48d76432481 assets/houseki/models/item/pinku_spear.json
 7010c9b3b488ad8b4bd93810f501606dbf028736 assets/houseki/models/item/pinku_sword.json
 f0a2725589b8ffb4148db3bd163fe5125f329c90 assets/houseki/models/item/pinku_upgrade_smithing_template.json
+94bf99b2b484f873e9a171810fcec3c36d56cd23 assets/houseki/models/item/plaster.json
 65e397dc4b9538558fd83dd233a89d2867c9adf4 assets/houseki/models/item/platinum.json
 86f66baca9fd2b290d48a37cecde04013f256d11 assets/houseki/models/item/platinum_axe.json
 0a5457d62c4b6d5ec9df3ebcf785393c0705501e assets/houseki/models/item/platinum_boots.json

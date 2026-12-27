@@ -4,6 +4,7 @@ import anya.pizza.houseki.Houseki;
 import anya.pizza.houseki.block.ModBlocks;
 import anya.pizza.houseki.item.custom.*;
 import anya.pizza.houseki.trim.ModTrimMaterials;
+import net.minecraft.core.dispenser.DispenseBehaviorIds;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -39,7 +40,8 @@ public class ModItems {
     public static final Item METEORIC_IRON_INGOT = registerItem("meteoric_iron_ingot", Item::new);
     public static final Item SUGILITE = registerItem("sugilite", setting -> new Item(setting.trimMaterial(ModTrimMaterials.SUGILITE)));
     public static final Item BISMUTH = registerItem("bismuth", setting -> new Item(setting.trimMaterial(ModTrimMaterials.BISMUTH)));
-    public static final Item GYPSUM_DUST = registerItem("gypsum_dust", Item::new);
+    public static final Item GYPSUM_DUST = registerItem("gypsum_dust", setting -> new BoneMealItem(setting.dispensed(DispenseBehaviorIds.BONE_MEAL)));
+    public static final Item PLASTER = registerItem("plaster", Item::new);
 
     public static final Item TUNGSTEN_DRILL_BIT = registerItem("tungsten_drill_bit", setting -> new Item(setting.fireResistant()));
     public static final Item SIMPLE_DRILL_HEAD = registerItem("simple_drill_head", Item::new);

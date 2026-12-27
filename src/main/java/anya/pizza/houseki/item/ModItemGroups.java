@@ -164,8 +164,9 @@ public class ModItemGroups {
                         entries.accept(ModItems.SUGILITE);
                         entries.accept(ModItems.BISMUTH);
                         entries.accept(ModItems.GYPSUM_DUST);
-                        entries.accept(ModItems.DRILL_UPGRADE_SMITHING_TEMPLATE);
+                        entries.accept(ModItems.PLASTER);
 
+                        entries.accept(ModItems.DRILL_UPGRADE_SMITHING_TEMPLATE);
                         entries.accept(ModItems.TUNGSTEN_DRILL_BIT);
                         entries.accept(ModItems.DIAMOND_DRILL_BIT);
                         entries.accept(ModItems.SIMPLE_DRILL_HEAD);
@@ -174,8 +175,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.PREMIUM_DRILL_HEAD);
                         entries.accept(ModItems.SIMPLE_TUNGSTEN_DRILL);
                         entries.accept(ModItems.ENHANCED_TUNGSTEN_DRILL);
-                        entries.accept(ModItems.ADVANCED_TUNGSTEN_DRILL);
 
+                        entries.accept(ModItems.ADVANCED_TUNGSTEN_DRILL);
                         entries.accept(ModItems.PREMIUM_TUNGSTEN_DRILL);
                         entries.accept(ModItems.SIMPLE_DIAMOND_DRILL);
                         entries.accept(ModItems.ENHANCED_DIAMOND_DRILL);
@@ -184,8 +185,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.PINKU_SPEAR);
                         entries.accept(ModItems.RAINBOW_PYRITE_SPEAR);
                         entries.accept(ModItems.TUNGSTEN_SPEAR);
-                        entries.accept(ModItems.ALUMINUM_SPEAR);
 
+                        entries.accept(ModItems.ALUMINUM_SPEAR);
                         entries.accept(ModItems.SAPPHIRE_SPEAR);
                         entries.accept(ModItems.NEPHRITE_SPEAR);
                         entries.accept(ModItems.JADEITE_SPEAR);
@@ -194,8 +195,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.METEORIC_IRON_SPEAR);
                         entries.accept(ModItems.INGOT_CAST);
                         entries.accept(ModItems.PICKAXE_HEAD_CAST);
-                        entries.accept(ModItems.AXE_HEAD_CAST);
 
+                        entries.accept(ModItems.AXE_HEAD_CAST);
                         entries.accept(ModItems.SHOVEL_HEAD_CAST);
                         entries.accept(ModItems.SWORD_HEAD_CAST);
                         entries.accept(ModItems.HOE_HEAD_CAST);
@@ -204,8 +205,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.CHESTPLATE_CAST);
                         entries.accept(ModItems.LEGGINGS_CAST);
                         entries.accept(ModItems.BOOTS_CAST);
-                        entries.accept(ModItems.CS_PICKAXE_HEAD);
 
+                        entries.accept(ModItems.CS_PICKAXE_HEAD);
                         entries.accept(ModItems.CS_AXE_HEAD);
                         entries.accept(ModItems.CS_SHOVEL_HEAD);
                         entries.accept(ModItems.CS_SWORD_HEAD);
@@ -214,8 +215,8 @@ public class ModItemGroups {
                         entries.accept(ModItems.MI_PICKAXE_HEAD);
                         entries.accept(ModItems.MI_AXE_HEAD);
                         entries.accept(ModItems.MI_SHOVEL_HEAD);
-                        entries.accept(ModItems.MI_SWORD_HEAD);
 
+                        entries.accept(ModItems.MI_SWORD_HEAD);
                         entries.accept(ModItems.MI_HOE_HEAD);
                         entries.accept(ModItems.MI_SPEAR_HEAD);
 
