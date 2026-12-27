@@ -29,6 +29,7 @@ public class ModPlacedFeatures {
     public static final ResourceKey<PlacedFeature> NETHERRACK_PLATINUM_ORE_PLACED_KEY = registerKey("netherrack_platinum_ore_placed");
     public static final ResourceKey<PlacedFeature> SUGILITE_ORE_PLACED_KEY = registerKey("sugilite_ore_placed");
     public static final ResourceKey<PlacedFeature> BISMUTH_ORE_PLACED_KEY = registerKey("bismuth_ore_placed");
+    public static final ResourceKey<PlacedFeature> GYPSUM_ORE_PLACED_KEY = registerKey("gypsum_ore_placed");
 
     public static final ResourceKey<PlacedFeature> ORE_LIMESTONE_PLACED_KEY = registerKey("ore_limestone_placed");
     public static final ResourceKey<PlacedFeature> ORE_SLATE_PLACED_KEY = registerKey("ore_slate_placed");
@@ -71,8 +72,12 @@ public class ModPlacedFeatures {
 
         register(context, SUGILITE_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModFeatures.SUGILITE_ORE_KEY),
                 ModOrePlacement.modifiersWithCount(2, HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.absolute(70))));
+
         register(context, BISMUTH_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModFeatures.BISMUTH_ORE_KEY),
-                ModOrePlacement.modifiersWithCount(2, HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.top())));
+                ModOrePlacement.modifiersWithCount(2, HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.absolute(20))));
+
+        register(context, GYPSUM_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModFeatures.GYPSUM_ORE_KEY),
+                ModOrePlacement.modifiersWithCount(20, HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.top())));
 
 
         register(context, ORE_LIMESTONE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModFeatures.ORE_LIMESTONE_KEY),

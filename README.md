@@ -39,7 +39,7 @@ If you are using the Fabric version, then you'll need the [Fabric API](https://m
 | **Meteoric Iron**  |            Meteorites            | Close to Netherite  | Saturation        |
 | **Bismuth**        |    Overworld above Deepslate     | N/A                 | N/A               |
 | **Sugilite**       |        Nether up to Y 11         | N/A                 | N/A               |
-| **Gypsum**         |       Limestone Deposites        | N/A                 | N/A               |
+| **Gypsum**         |      Badlands/Desert Biomes      | N/A                 | N/A               |
 
 ---
 

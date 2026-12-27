@@ -32,6 +32,7 @@ public class ModFeatures {
     public static final ResourceKey<Feature> NETHERRACK_PLATINUM_ORE_KEY = registerKey("netherrack_platinum_ore");
     public static final ResourceKey<Feature> SUGILITE_ORE_KEY = registerKey("sugilite_ore");
     public static final ResourceKey<Feature> BISMUTH_ORE_KEY = registerKey("bismuth_ore");
+    public static final ResourceKey<Feature> GYPSUM_ORE_KEY = registerKey("gypsum_ore");
 
     public static final ResourceKey<Feature> ORE_LIMESTONE_KEY = registerKey("ore_limestone");
     public static final ResourceKey<Feature> ORE_SLATE_KEY = registerKey("ore_slate");
@@ -83,7 +84,10 @@ public class ModFeatures {
                         BlockReplacement.replace(deepslateReplaceables,ModBlocks.SLATE.defaultBlockState()));
 
         List<BlockReplacement> netherSugiliteOre = List.of(BlockReplacement.replace(netherrackReplaceables, ModBlocks.SUGILITE_ORE.defaultBlockState()));
+
         List<BlockReplacement> overworldBismuthOre = List.of(BlockReplacement.replace(stoneReplaceables, ModBlocks.BISMUTH_ORE.defaultBlockState()));
+
+        List<BlockReplacement> overworldGypsumOre = List.of(BlockReplacement.replace(stoneReplaceables, ModBlocks.GYPSUM_ORE.defaultBlockState()));
 
         context.register(PINKU_ORE_KEY, new OreFeature(endPinkuOres, 3));
         context.register(RAINBOW_PYRITE_ORE_KEY, new OreFeature(overworldRainbowPyriteOres, 10));
@@ -99,6 +103,7 @@ public class ModFeatures {
         context.register(NETHERRACK_PLATINUM_ORE_KEY, new OreFeature(netherPlatinumOres, 3));
         context.register(SUGILITE_ORE_KEY, new OreFeature(netherSugiliteOre, 4));
         context.register(BISMUTH_ORE_KEY, new OreFeature(overworldBismuthOre, 4));
+        context.register(GYPSUM_ORE_KEY, new OreFeature(overworldGypsumOre, 10));
 
         context.register(ORE_LIMESTONE_KEY, new OreFeature(overworldLimestoneOre, 64));
         context.register(ORE_SLATE_KEY, new OreFeature(overworldSlateOre, 64));
