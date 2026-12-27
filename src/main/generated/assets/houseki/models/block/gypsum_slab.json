@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "houseki:block/gypsum",
+    "side": "houseki:block/gypsum",
+    "top": "houseki:block/gypsum"
+  }
+}

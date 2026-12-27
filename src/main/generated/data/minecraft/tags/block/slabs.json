@@ -5,6 +5,9 @@
     "houseki:limestone_brick_slab",
     "houseki:slate_slab",
     "houseki:polished_slate_slab",
-    "houseki:slate_tile_slab"
+    "houseki:slate_tile_slab",
+    "houseki:gypsum_slab",
+    "houseki:polished_gypsum_slab",
+    "houseki:gypsum_brick_slab"
   ]
 }

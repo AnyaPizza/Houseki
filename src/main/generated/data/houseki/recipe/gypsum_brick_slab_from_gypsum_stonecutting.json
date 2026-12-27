@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "houseki:gypsum",
+  "result": {
+    "count": 2,
+    "id": "houseki:gypsum_brick_slab"
+  }
+}

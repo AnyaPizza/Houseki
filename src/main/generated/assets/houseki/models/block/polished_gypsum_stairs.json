@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "houseki:block/polished_gypsum",
+    "side": "houseki:block/polished_gypsum",
+    "top": "houseki:block/polished_gypsum"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "houseki:block/polished_gypsum_slab"
+    },
+    "type=double": {
+      "model": "houseki:block/polished_gypsum"
+    },
+    "type=top": {
+      "model": "houseki:block/polished_gypsum_slab_top"
+    }
+  }
+}

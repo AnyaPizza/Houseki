@@ -293,8 +293,8 @@ public class ModItemGroups {
                         entries.accept(ModBlocks.POLISHED_SLATE_WALL);
                         entries.accept(ModBlocks.CHISELED_SLATE);
 
-                        entries.accept(ModBlocks.GYPSUM);
                         entries.accept(ModBlocks.GYPSUM_ORE);
+                        entries.accept(ModBlocks.GYPSUM);
                         entries.accept(ModBlocks.GYPSUM_STAIRS);
                         entries.accept(ModBlocks.GYPSUM_SLAB);
                         entries.accept(ModBlocks.GYPSUM_WALL);

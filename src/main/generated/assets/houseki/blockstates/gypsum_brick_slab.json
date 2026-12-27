@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "houseki:block/gypsum_brick_slab"
+    },
+    "type=double": {
+      "model": "houseki:block/gypsum_bricks"
+    },
+    "type=top": {
+      "model": "houseki:block/gypsum_brick_slab_top"
+    }
+  }
+}

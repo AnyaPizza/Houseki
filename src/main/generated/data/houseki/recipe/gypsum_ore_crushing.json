@@ -1,0 +1,7 @@
+{
+  "type": "houseki:crusher",
+  "auxiliary_result": "houseki:gypsum_dust",
+  "crushingTime": 250,
+  "ingredient": "houseki:gypsum_ore",
+  "result": "houseki:gypsum_dust"
+}

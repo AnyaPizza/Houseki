@@ -5,6 +5,9 @@
     "houseki:polished_limestone_wall",
     "houseki:slate_wall",
     "houseki:slate_tile_wall",
-    "houseki:polished_slate_wall"
+    "houseki:polished_slate_wall",
+    "houseki:gypsum_wall",
+    "houseki:gypsum_brick_wall",
+    "houseki:polished_gypsum_wall"
   ]
 }

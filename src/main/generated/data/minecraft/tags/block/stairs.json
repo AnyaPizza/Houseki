@@ -5,6 +5,9 @@
     "houseki:limestone_brick_stairs",
     "houseki:slate_stairs",
     "houseki:polished_slate_stairs",
-    "houseki:slate_tile_stairs"
+    "houseki:slate_tile_stairs",
+    "houseki:gypsum_stairs",
+    "houseki:polished_gypsum_stairs",
+    "houseki:gypsum_brick_stairs"
   ]
 }
