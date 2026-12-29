@@ -44,6 +44,7 @@
   "block.houseki.deepslate_scheelite_ore": "Deepslate Scheelite Ore",
   "block.houseki.crusher": "Crusher",
   "block.houseki.foundry": "Foundry",
+  "block.houseki.hydro_crafter": "Hydro Crafter",
   "block.houseki.bauxite": "Bauxite",
   "block.houseki.aluminum_glass": "Aluminum Glass",
   "block.houseki.aluminum_glass_pane": "Aluminum Glass Pane",
@@ -299,6 +300,7 @@
 
   "gui.houseki.crusher": "Crusher",
   "gui.houseki.foundry": "Foundry",
+  "gui.houseki.hydro_crafter": "Hydro Crafter",
 
   "trim_material.houseki.rainbow_pyrite": "Rainbow Pyrite",
   "trim_material.houseki.pinku": "Pinku",

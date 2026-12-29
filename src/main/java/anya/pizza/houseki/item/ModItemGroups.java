@@ -265,6 +265,7 @@ public class ModItemGroups {
 
                         entries.accept(ModBlocks.CRUSHER);
                         entries.accept(ModBlocks.FOUNDRY);
+                        entries.accept(ModBlocks.HYDRO_CRAFTER);
 
                         entries.accept(ModBlocks.LIMESTONE);
                         entries.accept(ModBlocks.LIMESTONE_STAIRS);

@@ -34,6 +34,7 @@ public class HousekiFabric implements ModInitializer {
 		RecipeSynchronization.synchronizeRecipeSerializer(ModSerializer.CRUSHER_SERIALIZER);
 		RecipeSynchronization.synchronizeRecipeSerializer(ModSerializer.FOUNDRY_MELTING_SERIALIZER);
 		RecipeSynchronization.synchronizeRecipeSerializer(ModSerializer.FOUNDRY_CASTING_SERIALIZER);
+		RecipeSynchronization.synchronizeRecipeSerializer(ModSerializer.HYDRO_CRAFTER_SERIALIZER);
 		ModTypes.registerRecipeTypes();
 		ModStructures.register();
 		ModStructures.registerPiece();

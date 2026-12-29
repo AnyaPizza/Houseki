@@ -38,7 +38,7 @@ public final class HousekiNeoForge {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, HousekiNeoForge::breakBlock);
         NeoForge.EVENT_BUS.addListener((ServerTickEvent.Post event) -> TrimEffectHandler.tick(event.getServer()));
         NeoForge.EVENT_BUS.addListener((OnDatapackSyncEvent event) -> event.sendRecipes(
-                ModTypes.CRUSHER_TYPE, ModTypes.MELTING_FOUNDRY_TYPE, ModTypes.CASTING_FOUNDRY_TYPE));
+                ModTypes.CRUSHER_TYPE, ModTypes.MELTING_FOUNDRY_TYPE, ModTypes.CASTING_FOUNDRY_TYPE, ModTypes.HYDRO_CRAFTER_TYPE));
     }
 
     private static void register(RegisterEvent event) {
@@ -61,6 +61,7 @@ public final class HousekiNeoForge {
     private static void registerCapabilities(RegisterCapabilitiesEvent event) {
         event.registerBlockEntity(Capabilities.Item.BLOCK, ModBlockEntities.CRUSHER_BE, WorldlyContainerWrapper::new);
         event.registerBlockEntity(Capabilities.Item.BLOCK, ModBlockEntities.FOUNDRY_BE, WorldlyContainerWrapper::new);
+        event.registerBlockEntity(Capabilities.Item.BLOCK, ModBlockEntities.HYDRO_CRAFTER_BE, WorldlyContainerWrapper::new);
     }
 
     private static void addLoot(LootTableLoadEvent event) {

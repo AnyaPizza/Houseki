@@ -3,6 +3,7 @@ package anya.pizza.houseki.block;
 import anya.pizza.houseki.Houseki;
 import anya.pizza.houseki.block.custom.CrusherBlock;
 import anya.pizza.houseki.block.custom.FoundryBlock;
+import anya.pizza.houseki.block.custom.HydroCrafterBlock;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DoorBlock;
@@ -284,6 +285,16 @@ public class ModBlocks {
     public static final Block FOUNDRY = registerBlock("foundry",
             properties -> new FoundryBlock(properties
                     .mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3.5F).lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 13 : 0)));
+
+    public static final Block HYDRO_CRAFTER = registerBlock("hydro_crafter",
+            properties -> new HydroCrafterBlock(properties
+                    .mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(3.5F).lightLevel(state -> state.getValue(BlockStateProperties.LIT) ? 13 : 0)
+                    .noOcclusion().isValidSpawn((_, _, _, _) -> false).isSuffocating((_, _, _) -> false)) {
+                @Override
+                public @NonNull VoxelShape getVisualShape(@NonNull BlockState state, @NonNull BlockGetter world, @NonNull BlockPos pos, @NonNull CollisionContext context) {
+                return super.getVisualShape(state, world, pos, context);
+                }
+            });
 
     public static ResourceKey<Block> create(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();

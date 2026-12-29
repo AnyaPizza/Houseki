@@ -7,7 +7,7 @@ public record CrusherRecipeInput(ItemStack input) implements RecipeInput {
     @Override
     public ItemStack getItem(int slot) {
         if (slot != 0) {
-            throw new IllegalArgumentException("No item at slot " + slot);
+            throw new IllegalArgumentException("No item at slot: " + slot);
         }
         return this.input;
     }

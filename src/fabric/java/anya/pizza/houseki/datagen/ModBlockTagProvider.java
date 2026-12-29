@@ -93,14 +93,16 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.SUGILITE_BLOCK))
                 .add(ModBlocks.create(ModBlocks.SUGILITE_ORE))
                 .add(ModBlocks.create(ModBlocks.BISMUTH_BLOCK))
-                .add(ModBlocks.create(ModBlocks.BISMUTH_ORE));
+                .add(ModBlocks.create(ModBlocks.BISMUTH_ORE))
+                .add(ModBlocks.create(ModBlocks.HYDRO_CRAFTER));
 
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.create(ModBlocks.BAUXITE))
                 .add(ModBlocks.create(ModBlocks.ALUMINUM_DOOR))
                 .add(ModBlocks.create(ModBlocks.ALUMINUM_TRAPDOOR))
                 .add(ModBlocks.create(ModBlocks.CRUSHER))
-                .add(ModBlocks.create(ModBlocks.FOUNDRY));
+                .add(ModBlocks.create(ModBlocks.FOUNDRY))
+                .add(ModBlocks.create(ModBlocks.HYDRO_CRAFTER));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.create(ModBlocks.BLOCK_OF_PINKU))
@@ -240,5 +242,10 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.create(ModBlocks.BISMUTH_ORE))
                 .add(ModBlocks.create(ModBlocks.SUGILITE_ORE))
                 .add(ModBlocks.create(ModBlocks.GYPSUM_ORE));
+
+        tag(ModTags.Blocks.HOUSEKI_MACHINES)
+                .add(ModBlocks.create(ModBlocks.CRUSHER))
+                .add(ModBlocks.create(ModBlocks.FOUNDRY))
+                .add(ModBlocks.create(ModBlocks.HYDRO_CRAFTER));
     }
 }

@@ -1,15 +1,16 @@
 // 26.4.1	-999999999-01-01T00:00:00	Houseki/Tags for minecraft:block
 1b50a67efc31f461ce0bca94ec806cbf528412db data/houseki/tags/block/coal_ore.json
 23caf7f61e4b2f6fa59b168a7ee49539eb44acf1 data/houseki/tags/block/enhanced_mineable.json
+0735a5f51d03877882ea465b7278cc477392a4bc data/houseki/tags/block/houseki_machines.json
 f43cd685909642f7c87246b22b5f5384143133b9 data/houseki/tags/block/houseki_ores.json
 3a66abbccee19c62ed0bf70fea7577424b446c38 data/houseki/tags/block/meteor_wont_replace.json
 80ad3ac92e1280a2f60b25a83d2a16751740cc33 data/houseki/tags/block/premium_mineable.json
 4ddfe713b0802ead80420fbe3fead91c48a362bf data/minecraft/tags/block/beacon_base_blocks.json
 0f1595e54291f56a27bc1017154402fbafdc332a data/minecraft/tags/block/dragon_immune.json
-06a094c45ad210de9e3967b75a98d7427d27ddfa data/minecraft/tags/block/mineable/pickaxe.json
+5765ff194683cc92ffc93ccd6e878461ccd75b1d data/minecraft/tags/block/mineable/pickaxe.json
 619533fcf65797b48dcb726400d5332640971a28 data/minecraft/tags/block/needs_diamond_tool.json
 7186748dab937ffa01783f36b326b69cb249cd7b data/minecraft/tags/block/needs_iron_tool.json
-8042232e98082cb0ac88494b0443da417616cdb6 data/minecraft/tags/block/needs_stone_tool.json
+9d09ce4e99108bf2b684748caf541ee9ef47223a data/minecraft/tags/block/needs_stone_tool.json
 9fcfb454778b8d6c5dab142fcf066a1dc9ec2be2 data/minecraft/tags/block/slabs.json
 563c70717cd783b656542048368dc390fe5f4780 data/minecraft/tags/block/stairs.json
 0124059924831518aa5831f14140d7874d1d5bf6 data/minecraft/tags/block/walls.json

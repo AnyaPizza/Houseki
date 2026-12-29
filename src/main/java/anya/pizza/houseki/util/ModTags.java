@@ -47,6 +47,8 @@ public class ModTags {
 
         public static final TagKey<Block> HOUSEKI_ORES = createTag("houseki_ores");
 
+        public static final TagKey<Block> HOUSEKI_MACHINES = createTag("houseki_machines");
+
         private static TagKey<Block> createTag(String name) {
             return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Houseki.MOD_ID, name));
         }
