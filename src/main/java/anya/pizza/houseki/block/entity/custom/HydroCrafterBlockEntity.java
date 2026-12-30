@@ -7,6 +7,7 @@ import anya.pizza.houseki.recipe.HydroCrafterRecipe;
 import anya.pizza.houseki.recipe.HydroCrafterRecipeInput;
 import anya.pizza.houseki.recipe.ModTypes;
 import anya.pizza.houseki.screen.MachineMenuProvider;
+import anya.pizza.houseki.screen.custom.HydroCrafterScreenHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.NonNullList;
@@ -38,9 +39,9 @@ import java.util.Optional;
 public class HydroCrafterBlockEntity extends BlockEntity implements MachineMenuProvider, ImplementedInventory {
     private final NonNullList<ItemStack> inventory = NonNullList.withSize(4, ItemStack.EMPTY);
 
-    private static final int INPUT_SLOT = 0;
-    private static final int INPUT2_SLOT = 1;
-    private static final int WATER_SLOT = 2;
+    private static final int WATER_SLOT = 0;
+    private static final int INPUT_SLOT = 1;
+    private static final int INPUT2_SLOT = 2;
     private static final int OUTPUT_SLOT = 3;
     protected final ContainerData propertyDelegate;
     private int progress = 0;
@@ -99,13 +100,14 @@ public class HydroCrafterBlockEntity extends BlockEntity implements MachineMenuP
     }
 
     @Override
-    public Component getDisplayName() {
+    public @Nullable Component getDisplayName() {
         return Component.translatable("gui.houseki.hydro_crafter");
     }
 
+    @Nullable
     @Override
-    public @Nullable AbstractContainerMenu createMenu(int syncId, Inventory playerInventory, Player player) {
-        return null;
+    public AbstractContainerMenu createMenu(int syncId, @Nullable Inventory playerInventory, @Nullable Player player) {
+        return new HydroCrafterScreenHandler(syncId, playerInventory, this, propertyDelegate);
     }
 
     @Override

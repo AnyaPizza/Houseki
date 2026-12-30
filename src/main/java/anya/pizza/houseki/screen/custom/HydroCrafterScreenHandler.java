@@ -32,9 +32,10 @@ public class HydroCrafterScreenHandler extends AbstractContainerMenu {
         this.inventory = (entity instanceof Container container) ? container : new SimpleContainer(4);
         checkContainerSize(this.inventory, 4);
         this.propertyDelegate = data;
-        this.addSlot(new Slot(inventory, 0, 26, 46, Slot.Section.INPUT)); //Water Slot
-        this.addSlot(new Slot(inventory, 1, 43, 19, Slot.Section.INPUT)); //Input 1 Slot
-        this.addSlot(new Slot(inventory, 3, 142, 35, Slot.Section.RESULT) { //Output Slot
+        this.addSlot(new Slot(inventory, 0, 26, 47, Slot.Section.INPUT)); //Water Slot
+        this.addSlot(new Slot(inventory, 1, 81, 24, Slot.Section.INPUT)); //Input 1 Slot
+        this.addSlot(new Slot(inventory, 1, 81, 42, Slot.Section.INPUT)); //Input 2 Slot
+        this.addSlot(new Slot(inventory, 3, 143, 33, Slot.Section.RESULT) { //Output Slot
             @Override public boolean mayPlace(ItemStack stack) {
                 return false;
             }
@@ -105,7 +106,7 @@ public class HydroCrafterScreenHandler extends AbstractContainerMenu {
     private void addPlayerInventory(Inventory playerInventory) {
         for (int i = 0; i < 3; ++i) {
             for (int l = 0; l < 9; ++l) {
-                this.addSlot(new Slot(playerInventory, l + i * 9 * 9, 8 + l * 18, 84 + i * 18, Slot.Section.INVENTORY));
+                this.addSlot(new Slot(playerInventory, l + i * 9 + 9, 8 + l * 18, 84 + i * 18, Slot.Section.INVENTORY));
             }
         }
     }

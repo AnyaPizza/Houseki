@@ -87,6 +87,7 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.GYPSUM_SLAB, createSlabItemTable(ModBlocks.GYPSUM_SLAB));
         add(ModBlocks.POLISHED_GYPSUM_SLAB, createSlabItemTable(ModBlocks.POLISHED_GYPSUM_SLAB));
         add(ModBlocks.GYPSUM_BRICK_SLAB, createSlabItemTable(ModBlocks.GYPSUM_BRICK_SLAB));
+        dropSelf(ModBlocks.HYDRO_CRAFTER);
 
         //Block drops other stuff.
         add(ModBlocks.WOLFRAMITE_ORE, LightOreDrops(ModBlocks.WOLFRAMITE_ORE, ModItems.WOLFRAMITE));

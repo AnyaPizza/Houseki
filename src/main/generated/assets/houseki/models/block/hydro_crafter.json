@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/orientable",
+  "parent": "minecraft:block/orientable_with_bottom",
   "textures": {
+    "bottom": "houseki:block/hydro_crafter_bottom",
     "front": "houseki:block/hydro_crafter_front",
     "side": "houseki:block/hydro_crafter_side",
     "top": "houseki:block/hydro_crafter_top"

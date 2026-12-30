@@ -64,10 +64,9 @@ public class ModModelProvider extends FabricModelProvider {
         BlockModelGenerators.BlockFamilyProvider polishedGypsumPool = blockStateModelGenerator.family(ModBlocks.POLISHED_GYPSUM);
         blockStateModelGenerator.createTrivialCube(ModBlocks.CHISELED_GYPSUM);
 
-
         blockStateModelGenerator.createFurnace(ModBlocks.CRUSHER, TexturedModel.ORIENTABLE_ONLY_TOP);
         blockStateModelGenerator.createFurnace(ModBlocks.FOUNDRY, TexturedModel.ORIENTABLE_ONLY_TOP);
-        blockStateModelGenerator.createFurnace(ModBlocks.HYDRO_CRAFTER, TexturedModel.ORIENTABLE_ONLY_TOP);
+        blockStateModelGenerator.createFurnace(ModBlocks.HYDRO_CRAFTER, TexturedModel.ORIENTABLE);
 
         limestonePool.stairs(ModBlocks.LIMESTONE_STAIRS);
         limestoneBrickPool.stairs(ModBlocks.LIMESTONE_BRICK_STAIRS);
