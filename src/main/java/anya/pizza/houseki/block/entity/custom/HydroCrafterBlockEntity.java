@@ -208,6 +208,7 @@ public class HydroCrafterBlockEntity extends BlockEntity implements MachineMenuP
         HydroCrafterRecipe hydroCrafterRecipe = recipe.get().value();
         insertOrIncrement(OUTPUT_SLOT, hydroCrafterRecipe.getResult(null));
         inventory.get(INPUT_SLOT).shrink(1);
+        inventory.get(INPUT2_SLOT).shrink(1);
     }
 
     private void insertOrIncrement(int slot, ItemStack result) {
@@ -232,13 +233,22 @@ public class HydroCrafterBlockEntity extends BlockEntity implements MachineMenuP
 
     @Override
     public int @NonNull [] getSlotsForFace(@NonNull Direction side) {
-        return side == Direction.DOWN ? new int[]{OUTPUT_SLOT} : new int[]{INPUT_SLOT, WATER_SLOT};
+        return side == Direction.DOWN ? new int[]{OUTPUT_SLOT} : new int[]{INPUT_SLOT, INPUT2_SLOT, WATER_SLOT};
     }
 
     @Override
     public boolean canPlaceItemThroughFace(int slot, @NonNull ItemStack stack, @Nullable Direction side) {
         if (slot == WATER_SLOT) return getWaterUse(stack) > 0;
         if (slot == INPUT_SLOT) {
+            Level level = getLevel();
+            if (level instanceof ServerLevel serverlevel) {
+                return serverlevel.recipeAccess()
+                        .getRecipeFor(ModTypes.HYDRO_CRAFTER_TYPE, new HydroCrafterRecipeInput(stack), level)
+                        .isPresent();
+            }
+            return false;
+        }
+        if (slot == INPUT2_SLOT) {
             Level level = getLevel();
             if (level instanceof ServerLevel serverlevel) {
                 return serverlevel.recipeAccess()

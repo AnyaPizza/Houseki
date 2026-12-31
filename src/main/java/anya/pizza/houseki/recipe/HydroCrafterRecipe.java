@@ -13,7 +13,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.Level;
 
-public record HydroCrafterRecipe(Ingredient inputItem, Item output, int hCraftingTime) implements Recipe<HydroCrafterRecipeInput> {
+public record HydroCrafterRecipe(Ingredient inputItem, Ingredient inputItem2, Item output, int hCraftingTime) implements Recipe<HydroCrafterRecipeInput> {
     public static final int DEFAULT_H_CRAFTING_TIME = 200;
 
     public static class Type implements RecipeType<HydroCrafterRecipe> {
@@ -55,12 +55,14 @@ public record HydroCrafterRecipe(Ingredient inputItem, Item output, int hCraftin
     public static final RecipeSerializer<HydroCrafterRecipe> SERIALIZER = new RecipeSerializer<>(
             RecordCodecBuilder.mapCodec(inst -> inst.group(
                     Ingredient.CODEC.fieldOf("ingredient").forGetter(HydroCrafterRecipe::inputItem),
+                    Ingredient.CODEC.fieldOf("ingredient").forGetter(HydroCrafterRecipe::inputItem2),
                     BuiltInRegistries.ITEM.byNameCodec().fieldOf("result").forGetter(HydroCrafterRecipe::output),
                     Codec.INT.optionalFieldOf("hCraftingTime", DEFAULT_H_CRAFTING_TIME).forGetter(HydroCrafterRecipe::hCraftingTime)
             ).apply(inst, HydroCrafterRecipe::new)),
 
             StreamCodec.composite(
                     Ingredient.CONTENTS_STREAM_CODEC, HydroCrafterRecipe::inputItem,
+                    Ingredient.CONTENTS_STREAM_CODEC, HydroCrafterRecipe::inputItem2,
                     ByteBufCodecs.registry(Registries.ITEM), HydroCrafterRecipe::output,
                     ByteBufCodecs.VAR_INT.<RegistryFriendlyByteBuf>cast(), HydroCrafterRecipe::hCraftingTime,
                     HydroCrafterRecipe::new
