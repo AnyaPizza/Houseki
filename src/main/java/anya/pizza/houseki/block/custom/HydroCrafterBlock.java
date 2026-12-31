@@ -37,6 +37,7 @@ public class HydroCrafterBlock extends BaseEntityBlock {
 
     public HydroCrafterBlock(Properties settings) {
         super(settings);
+        this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(LIT, false));
     }
 
     @Override
@@ -46,11 +47,12 @@ public class HydroCrafterBlock extends BaseEntityBlock {
 
     @Override
     protected @NonNull BlockState mirror(BlockState state, Mirror mirror) {
-        return state.rotate(mirror.getRotation(state.getValue(FACING)));
+        return state.setValue(FACING, mirror.mirror(state.getValue(FACING)));
+        //return state.rotate(mirror.getRotation(state.getValue(FACING)));
     }
 
     @Override
-    public @org.jetbrains.annotations.Nullable BlockState getStateForPlacement(BlockPlaceContext ctx) {
+    public BlockState getStateForPlacement(BlockPlaceContext ctx) {
         return this.defaultBlockState().setValue(FACING, ctx.getHorizontalDirection().getOpposite())
                 .setValue(LIT, false);
     }
