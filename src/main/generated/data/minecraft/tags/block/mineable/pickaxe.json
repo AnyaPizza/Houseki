@@ -76,6 +76,22 @@
     "houseki:sugilite_ore",
     "houseki:bismuth_block",
     "houseki:bismuth_ore",
-    "houseki:hydro_crafter"
+    "houseki:hydro_crafter",
+    "houseki:white_gypsum",
+    "houseki:light_gray_gypsum",
+    "houseki:gray_gypsum",
+    "houseki:black_gypsum",
+    "houseki:brown_gypsum",
+    "houseki:red_gypsum",
+    "houseki:orange_gypsum",
+    "houseki:yellow_gypsum",
+    "houseki:lime_gypsum",
+    "houseki:green_gypsum",
+    "houseki:cyan_gypsum",
+    "houseki:light_blue_gypsum",
+    "houseki:blue_gypsum",
+    "houseki:purple_gypsum",
+    "houseki:magenta_gypsum",
+    "houseki:pink_gypsum"
   ]
 }

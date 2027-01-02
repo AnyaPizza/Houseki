@@ -88,6 +88,38 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.POLISHED_GYPSUM_SLAB, createSlabItemTable(ModBlocks.POLISHED_GYPSUM_SLAB));
         add(ModBlocks.GYPSUM_BRICK_SLAB, createSlabItemTable(ModBlocks.GYPSUM_BRICK_SLAB));
         dropSelf(ModBlocks.HYDRO_CRAFTER);
+        dropSelf(ModBlocks.WHITE_GYPSUM);
+        dropSelf(ModBlocks.WHITE_GYPSUM_POWDER);
+        dropSelf(ModBlocks.LIGHT_GRAY_GYPSUM);
+        dropSelf(ModBlocks.LIGHT_GRAY_GYPSUM_POWDER);
+        dropSelf(ModBlocks.GRAY_GYPSUM);
+        dropSelf(ModBlocks.GRAY_GYPSUM_POWDER);
+        dropSelf(ModBlocks.BLACK_GYPSUM);
+        dropSelf(ModBlocks.BLACK_GYPSUM_POWDER);
+        dropSelf(ModBlocks.BROWN_GYPSUM);
+        dropSelf(ModBlocks.BROWN_GYPSUM_POWDER);
+        dropSelf(ModBlocks.RED_GYPSUM);
+        dropSelf(ModBlocks.RED_GYPSUM_POWDER);
+        dropSelf(ModBlocks.ORANGE_GYPSUM);
+        dropSelf(ModBlocks.ORANGE_GYPSUM_POWDER);
+        dropSelf(ModBlocks.YELLOW_GYPSUM);
+        dropSelf(ModBlocks.YELLOW_GYPSUM_POWDER);
+        dropSelf(ModBlocks.LIME_GYPSUM);
+        dropSelf(ModBlocks.LIME_GYPSUM_POWDER);
+        dropSelf(ModBlocks.GREEN_GYPSUM);
+        dropSelf(ModBlocks.GREEN_GYPSUM_POWDER);
+        dropSelf(ModBlocks.CYAN_GYPSUM);
+        dropSelf(ModBlocks.CYAN_GYPSUM_POWDER);
+        dropSelf(ModBlocks.LIGHT_BLUE_GYPSUM);
+        dropSelf(ModBlocks.LIGHT_BLUE_GYPSUM_POWDER);
+        dropSelf(ModBlocks.BLUE_GYPSUM);
+        dropSelf(ModBlocks.BLUE_GYPSUM_POWDER);
+        dropSelf(ModBlocks.PURPLE_GYPSUM);
+        dropSelf(ModBlocks.PURPLE_GYPSUM_POWDER);
+        dropSelf(ModBlocks.MAGENTA_GYPSUM);
+        dropSelf(ModBlocks.MAGENTA_GYPSUM_POWDER);
+        dropSelf(ModBlocks.PINK_GYPSUM);
+        dropSelf(ModBlocks.PINK_GYPSUM_POWDER);
 
         //Block drops other stuff.
         add(ModBlocks.WOLFRAMITE_ORE, LightOreDrops(ModBlocks.WOLFRAMITE_ORE, ModItems.WOLFRAMITE));

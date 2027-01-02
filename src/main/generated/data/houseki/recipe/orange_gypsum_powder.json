@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "gypsum_powder",
+  "ingredients": [
+    "minecraft:orange_dye",
+    "houseki:gypsum_dust",
+    "houseki:gypsum_dust",
+    "houseki:gypsum_dust",
+    "houseki:gypsum_dust",
+    "houseki:gypsum_dust",
+    "houseki:gypsum_dust",
+    "houseki:plaster",
+    "houseki:plaster"
+  ],
+  "result": {
+    "count": 8,
+    "id": "houseki:orange_gypsum_powder"
+  }
+}

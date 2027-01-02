@@ -318,6 +318,39 @@ public class ModItemGroups {
                         entries.accept(ModBlocks.BISMUTH_BLOCK);
                         entries.accept(ModBlocks.SUGILITE_ORE);
                         entries.accept(ModBlocks.SUGILITE_BLOCK);
+
+                        entries.accept(ModBlocks.WHITE_GYPSUM);
+                        entries.accept(ModBlocks.WHITE_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.LIGHT_GRAY_GYPSUM);
+                        entries.accept(ModBlocks.LIGHT_GRAY_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.GRAY_GYPSUM);
+                        entries.accept(ModBlocks.GRAY_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.BLACK_GYPSUM);
+                        entries.accept(ModBlocks.BLACK_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.BROWN_GYPSUM);
+                        entries.accept(ModBlocks.BROWN_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.RED_GYPSUM);
+                        entries.accept(ModBlocks.RED_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.ORANGE_GYPSUM);
+                        entries.accept(ModBlocks.ORANGE_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.YELLOW_GYPSUM);
+                        entries.accept(ModBlocks.YELLOW_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.LIME_GYPSUM);
+                        entries.accept(ModBlocks.LIME_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.GREEN_GYPSUM);
+                        entries.accept(ModBlocks.GREEN_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.CYAN_GYPSUM);
+                        entries.accept(ModBlocks.CYAN_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.LIGHT_BLUE_GYPSUM);
+                        entries.accept(ModBlocks.LIGHT_BLUE_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.BLUE_GYPSUM);
+                        entries.accept(ModBlocks.BLUE_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.PURPLE_GYPSUM);
+                        entries.accept(ModBlocks.PURPLE_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.MAGENTA_GYPSUM);
+                        entries.accept(ModBlocks.MAGENTA_GYPSUM_POWDER);
+                        entries.accept(ModBlocks.PINK_GYPSUM);
+                        entries.accept(ModBlocks.PINK_GYPSUM_POWDER);
                     }).build());
     
     public static void registerItemGroups() {

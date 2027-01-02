@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Blocks;
@@ -634,6 +635,87 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .pattern("###")
                         .define('#', ModItems.STEEL).unlockedBy(getHasName(ModItems.STEEL), has(ModItems.STEEL))
                         .define('B', Items.IRON_BOOTS).unlockedBy(getHasName(Items.IRON_BOOTS), has(Items.IRON_BOOTS))
+                        .save(output);
+
+                //Gypsum Powder
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.WHITE_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.white()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                                .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                                .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_GRAY_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.lightGray()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRAY_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.gray()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACK_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.black()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BROWN_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.brown()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RED_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.red()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.ORANGE_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.orange()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.YELLOW_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.yellow()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIME_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.lime()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GREEN_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.green()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CYAN_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.cyan()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_BLUE_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.lightBlue()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLUE_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.blue()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PURPLE_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.purple()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MAGENTA_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.magenta()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
+                        .save(output);
+
+                shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PINK_GYPSUM_POWDER, 8)
+                        .requires(Items.DYE.pink()).requires(ModItems.GYPSUM_DUST, 6).requires(ModItems.PLASTER, 2)
+                        .group("gypsum_powder").unlockedBy("has_gypsum_dust", has(ModItems.GYPSUM_DUST)).unlockedBy("has_plaster", has(ModItems.PLASTER))
                         .save(output);
 
                 //Smithing Template Dupe Recipe

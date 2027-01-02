@@ -94,6 +94,39 @@ public class ModModelProvider extends FabricModelProvider {
         gypsumPool.wall(ModBlocks.GYPSUM_WALL);
         gypsumBrickPool.wall(ModBlocks.GYPSUM_BRICK_WALL);
         polishedGypsumPool.wall(ModBlocks.POLISHED_GYPSUM_WALL);
+
+        blockStateModelGenerator.createTrivialCube(ModBlocks.WHITE_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.WHITE_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.LIGHT_GRAY_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.LIGHT_GRAY_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.GRAY_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.GRAY_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BLACK_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BLACK_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BROWN_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BROWN_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.RED_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.RED_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.ORANGE_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.ORANGE_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.YELLOW_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.YELLOW_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.LIME_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.LIME_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.GREEN_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.GREEN_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.CYAN_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.CYAN_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.LIGHT_BLUE_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.LIGHT_BLUE_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BLUE_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.BLUE_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.PURPLE_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.PURPLE_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.MAGENTA_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.MAGENTA_GYPSUM_POWDER);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.PINK_GYPSUM);
+        blockStateModelGenerator.createTrivialCube(ModBlocks.PINK_GYPSUM_POWDER);
     }
 
     @Override
