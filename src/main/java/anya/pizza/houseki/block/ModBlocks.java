@@ -124,97 +124,97 @@ public class ModBlocks {
             properties -> new Block(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block BLACK_GYPSUM_POWDER = registerBlock("black_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block BLUE_GYPSUM = registerBlock("blue_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_BLUE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block BLUE_GYPSUM_POWDER = registerBlock("blue_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_BLUE).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_BLUE).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block BROWN_GYPSUM = registerBlock("brown_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block BROWN_GYPSUM_POWDER = registerBlock("brown_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block CYAN_GYPSUM = registerBlock("cyan_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_CYAN).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block CYAN_GYPSUM_POWDER = registerBlock("cyan_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_CYAN).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_CYAN).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block GRAY_GYPSUM = registerBlock("gray_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_GRAY).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block GRAY_GYPSUM_POWDER = registerBlock("gray_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_GRAY).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_GRAY).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block GREEN_GYPSUM = registerBlock("green_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block GREEN_GYPSUM_POWDER = registerBlock("green_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block LIGHT_BLUE_GYPSUM = registerBlock("light_blue_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block LIGHT_BLUE_GYPSUM_POWDER = registerBlock("light_blue_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_LIGHT_BLUE).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block LIGHT_GRAY_GYPSUM = registerBlock("light_gray_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_LIGHT_GRAY).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block LIGHT_GRAY_GYPSUM_POWDER = registerBlock("light_gray_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_LIGHT_GRAY).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_LIGHT_GRAY).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block LIME_GYPSUM = registerBlock("lime_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_LIGHT_GREEN).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block LIME_GYPSUM_POWDER = registerBlock("lime_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_LIGHT_GREEN).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_LIGHT_GREEN).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block MAGENTA_GYPSUM = registerBlock("magenta_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block MAGENTA_GYPSUM_POWDER = registerBlock("magenta_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block ORANGE_GYPSUM = registerBlock("orange_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block ORANGE_GYPSUM_POWDER = registerBlock("orange_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block PINK_GYPSUM = registerBlock("pink_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_PINK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block PINK_GYPSUM_POWDER = registerBlock("pink_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_PINK).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_PINK).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block PURPLE_GYPSUM = registerBlock("purple_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_PURPLE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block PURPLE_GYPSUM_POWDER = registerBlock("purple_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_PURPLE).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_PURPLE).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block RED_GYPSUM = registerBlock("red_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block RED_GYPSUM_POWDER = registerBlock("red_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block WHITE_GYPSUM = registerBlock("white_gypsum",
             properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block WHITE_GYPSUM_POWDER = registerBlock("white_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block YELLOW_GYPSUM = registerBlock("yellow_gypsum",
             properties -> new Block(properties.mapColor(MapColor.COLOR_YELLOW).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     public static final Block YELLOW_GYPSUM_POWDER = registerBlock("yellow_gypsum_powder",
-            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_YELLOW).instrument(NoteBlockInstrument.SNARE).requiresCorrectToolForDrops().strength(1.5F, 6)));
+            properties -> new GypsumPowderBlock(properties.mapColor(MapColor.COLOR_YELLOW).instrument(NoteBlockInstrument.SNARE).sound(BlockSoundSets.SAND).requiresCorrectToolForDrops().strength(1.5F, 6)));
 
     //Adds Ore
     public static final Block PINKU_ORE = registerBlock("pinku_ore",
